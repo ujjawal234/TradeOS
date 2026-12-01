@@ -1,11 +1,11 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-12-01",
  "companies": 497,
  "of": 502,
- "new_quarters": 8,
+ "new_quarters": 1,
  "errors": 0,
  "error_examples": [],
  "profiles": 504,
- "minutes": 1.1,
- "hot": 6
+ "minutes": 0.4,
+ "hot": 4
 }
