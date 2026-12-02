@@ -1,15 +1,19 @@
 {
  "oi": {
-  "days": 3688,
+  "days": 3689,
   "first": "2012-01-06",
-  "last": "2026-11-30",
-  "not_available": {}
+  "last": "2026-12-01",
+  "not_available": {
+   "http 404": 1
+  }
  },
  "vol": {
-  "days": 3692,
+  "days": 3693,
   "first": "2012-01-05",
-  "last": "2026-11-30",
-  "not_available": {}
+  "last": "2026-12-01",
+  "not_available": {
+   "http 404": 1
+  }
  },
  "fii_dii_cash": {
   "error": "'<=' not supported between instances of 'Timestamp' and 'str'"
