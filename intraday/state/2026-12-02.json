@@ -3,27 +3,333 @@
  "done": false,
  "agents": {
   "app_aintematrend1": {
-   "positions": {},
-   "trades": [],
-   "realized": 0.0,
-   "entries": {},
-   "last_bar": null,
+   "positions": {
+    "BAJFINANCE": {
+     "sym": "BAJFINANCE",
+     "qty": 304,
+     "entry": 1083.22,
+     "t_entry": "2026-12-02 14:03:00",
+     "stop": 1077.8,
+     "target": null,
+     "best": 1083.6,
+     "hi_seen": 1087.6,
+     "lo_seen": 1076.0
+    },
+    "M&M": {
+     "sym": "M&M",
+     "qty": 96,
+     "entry": 3413.68,
+     "t_entry": "2026-12-02 14:06:00",
+     "stop": 3396.61,
+     "target": null,
+     "best": 3416.8,
+     "hi_seen": 3422.0,
+     "lo_seen": 3350.3
+    },
+    "TATASTEEL": {
+     "sym": "TATASTEEL",
+     "qty": 2042,
+     "entry": 161.57,
+     "t_entry": "2026-12-02 14:18:00",
+     "stop": 160.76,
+     "target": null,
+     "best": 161.63,
+     "hi_seen": 163.67,
+     "lo_seen": 160.21
+    }
+   },
+   "trades": [
+    {
+     "sym": "KOTAKBANK",
+     "side": "long",
+     "qty": 638,
+     "entry": 516.95,
+     "t_entry": "2026-12-02 10:36:00",
+     "exit": 515.55,
+     "t_exit": "2026-12-02 10:39:00",
+     "reason": "exit rule",
+     "pnl": -1092.82,
+     "pnl_pct": -0.271
+    },
+    {
+     "sym": "CIPLA",
+     "side": "long",
+     "qty": 227,
+     "entry": 1451.39,
+     "t_entry": "2026-12-02 10:21:00",
+     "exit": 1444.91,
+     "t_exit": "2026-12-02 11:03:00",
+     "reason": "exit rule",
+     "pnl": -1667.98,
+     "pnl_pct": -0.446
+    },
+    {
+     "sym": "POWERGRID",
+     "side": "long",
+     "qty": 1220,
+     "entry": 270.4,
+     "t_entry": "2026-12-02 10:36:00",
+     "exit": 269.65,
+     "t_exit": "2026-12-02 11:21:00",
+     "reason": "exit rule",
+     "pnl": -1117.46,
+     "pnl_pct": -0.279
+    },
+    {
+     "sym": "EICHERMOT",
+     "side": "long",
+     "qty": 40,
+     "entry": 8074.61,
+     "t_entry": "2026-12-02 11:06:00",
+     "exit": 8046.89,
+     "t_exit": "2026-12-02 11:30:00",
+     "reason": "exit rule",
+     "pnl": -1302.25,
+     "pnl_pct": -0.343
+    },
+    {
+     "sym": "EICHERMOT",
+     "side": "long",
+     "qty": 40,
+     "entry": 8061.61,
+     "t_entry": "2026-12-02 11:33:00",
+     "exit": 8044.89,
+     "t_exit": "2026-12-02 11:57:00",
+     "reason": "exit rule",
+     "pnl": -862.05,
+     "pnl_pct": -0.207
+    },
+    {
+     "sym": "SHRIRAMFIN",
+     "side": "long",
+     "qty": 360,
+     "entry": 916.03,
+     "t_entry": "2026-12-02 11:12:00",
+     "exit": 918.23,
+     "t_exit": "2026-12-02 12:00:27",
+     "reason": "stop",
+     "pnl": 592.57,
+     "pnl_pct": 0.24
+    },
+    {
+     "sym": "BAJFINANCE",
+     "side": "long",
+     "qty": 305,
+     "entry": 1080.72,
+     "t_entry": "2026-12-02 12:27:00",
+     "exit": 1079.38,
+     "t_exit": "2026-12-02 12:30:00",
+     "reason": "exit rule",
+     "pnl": -605.11,
+     "pnl_pct": -0.124
+    },
+    {
+     "sym": "HDFCLIFE",
+     "side": "long",
+     "qty": 561,
+     "entry": 587.97,
+     "t_entry": "2026-12-02 12:30:00",
+     "exit": 587.09,
+     "t_exit": "2026-12-02 13:35:26",
+     "reason": "stop",
+     "pnl": -690.01,
+     "pnl_pct": -0.149
+    },
+    {
+     "sym": "ICICIBANK",
+     "side": "long",
+     "qty": 200,
+     "entry": 1642.73,
+     "t_entry": "2026-12-02 12:27:00",
+     "exit": 1643.87,
+     "t_exit": "2026-12-02 13:48:00",
+     "reason": "exit rule",
+     "pnl": 31.04,
+     "pnl_pct": 0.069
+    },
+    {
+     "sym": "ICICIBANK",
+     "side": "long",
+     "qty": 200,
+     "entry": 1646.53,
+     "t_entry": "2026-12-02 13:54:00",
+     "exit": 1644.47,
+     "t_exit": "2026-12-02 14:03:00",
+     "reason": "exit rule",
+     "pnl": -609.25,
+     "pnl_pct": -0.125
+    },
+    {
+     "sym": "TRENT",
+     "side": "long",
+     "qty": 98,
+     "entry": 3335.67,
+     "t_entry": "2026-12-02 11:21:00",
+     "exit": 3441.63,
+     "t_exit": "2026-12-02 14:18:26",
+     "reason": "stop",
+     "pnl": 10184.98,
+     "pnl_pct": 3.177
+    }
+   ],
+   "realized": 2565.582539370479,
+   "entries": {
+    "CIPLA": 1,
+    "KOTAKBANK": 1,
+    "POWERGRID": 1,
+    "EICHERMOT": 2,
+    "SHRIRAMFIN": 1,
+    "TRENT": 1,
+    "ICICIBANK": 2,
+    "BAJFINANCE": 2,
+    "HDFCLIFE": 1,
+    "M&M": 1,
+    "TATASTEEL": 1
+   },
+   "last_bar": "2026-12-02 14:39:00",
    "squared_off": false
   },
   "app_aintorblong01": {
-   "positions": {},
-   "trades": [],
-   "realized": 0.0,
-   "entries": {},
-   "last_bar": null,
+   "positions": {
+    "ADANIPORTS": {
+     "sym": "ADANIPORTS",
+     "qty": 132,
+     "entry": 1893.78,
+     "t_entry": "2026-12-02 09:50:00",
+     "stop": 1880.52,
+     "target": 1920.29,
+     "best": 1893.7786800000001,
+     "hi_seen": 1919.8,
+     "lo_seen": 1868.9
+    },
+    "M&M": {
+     "sym": "M&M",
+     "qty": 73,
+     "entry": 3402.68,
+     "t_entry": "2026-12-02 10:20:00",
+     "stop": 3378.86,
+     "target": 3450.32,
+     "best": 3402.6803999999997,
+     "hi_seen": 3422.0,
+     "lo_seen": 3350.3
+    },
+    "SHRIRAMFIN": {
+     "sym": "SHRIRAMFIN",
+     "qty": 271,
+     "entry": 921.78,
+     "t_entry": "2026-12-02 12:15:00",
+     "stop": 915.33,
+     "target": 934.69,
+     "best": 921.78432,
+     "hi_seen": 924.9,
+     "lo_seen": 905.35
+    },
+    "ASIANPAINT": {
+     "sym": "ASIANPAINT",
+     "qty": 97,
+     "entry": 2565.61,
+     "t_entry": "2026-12-02 13:10:00",
+     "stop": 2547.65,
+     "target": 2601.53,
+     "best": 2565.61302,
+     "hi_seen": 2573.3,
+     "lo_seen": 2512.7
+    }
+   },
+   "trades": [
+    {
+     "sym": "MARUTI",
+     "side": "long",
+     "qty": 18,
+     "entry": 13610.72,
+     "t_entry": "2026-12-02 10:20:00",
+     "exit": 13522.3,
+     "t_exit": "2026-12-02 11:50:00",
+     "reason": "exit rule",
+     "pnl": -1738.17,
+     "pnl_pct": -0.65
+    },
+    {
+     "sym": "TRENT",
+     "side": "long",
+     "qty": 75,
+     "entry": 3331.37,
+     "t_entry": "2026-12-02 11:15:00",
+     "exit": 3378.01,
+     "t_exit": "2026-12-02 12:46:26",
+     "reason": "target",
+     "pnl": 3347.04,
+     "pnl_pct": 1.4
+    }
+   ],
+   "realized": 1309.7580066240378,
+   "entries": {
+    "ADANIPORTS": 1,
+    "MARUTI": 1,
+    "M&M": 1,
+    "TRENT": 1,
+    "SHRIRAMFIN": 1,
+    "ASIANPAINT": 1
+   },
+   "last_bar": "2026-12-02 14:35:00",
    "squared_off": false
   },
   "app_aintorbshort1": {
-   "positions": {},
+   "positions": {
+    "BHARTIARTL": {
+     "sym": "BHARTIARTL",
+     "qty": -120,
+     "entry": 2067.69,
+     "t_entry": "2026-12-02 09:45:00",
+     "stop": 2082.16,
+     "target": 2038.74,
+     "best": 2067.68638,
+     "hi_seen": 2098.4,
+     "lo_seen": 2050.2
+    },
+    "COALINDIA": {
+     "sym": "COALINDIA",
+     "qty": -637,
+     "entry": 392.17,
+     "t_entry": "2026-12-02 09:50:00",
+     "stop": 394.92,
+     "target": 386.68,
+     "best": 392.17155,
+     "hi_seen": 397.0,
+     "lo_seen": 390.1
+    },
+    "BAJAJFINSV": {
+     "sym": "BAJAJFINSV",
+     "qty": -137,
+     "entry": 1819.64,
+     "t_entry": "2026-12-02 09:55:00",
+     "stop": 1832.37,
+     "target": 1794.16,
+     "best": 1819.636,
+     "hi_seen": 1859.9,
+     "lo_seen": 1805.0
+    },
+    "ONGC": {
+     "sym": "ONGC",
+     "qty": -1122,
+     "entry": 222.63,
+     "t_entry": "2026-12-02 10:00:00",
+     "stop": 224.18,
+     "target": 219.51,
+     "best": 222.625466,
+     "hi_seen": 225.8,
+     "lo_seen": 220.75
+    }
+   },
    "trades": [],
-   "realized": 0.0,
-   "entries": {},
-   "last_bar": null,
+   "realized": -299.1034643406,
+   "entries": {
+    "BHARTIARTL": 1,
+    "COALINDIA": 1,
+    "BAJAJFINSV": 1,
+    "ONGC": 1
+   },
+   "last_bar": "2026-12-02 14:35:00",
    "squared_off": false
   },
   "app_amv26tvmw80lkt": {
@@ -31,23 +337,64 @@
    "trades": [],
    "realized": 0.0,
    "entries": {},
-   "last_bar": null,
-   "squared_off": false
+   "last_bar": "2026-12-02 09:19:00",
+   "squared_off": true
   },
   "app_amv6bzrax3dpdn": {
    "positions": {},
    "trades": [],
    "realized": 0.0,
    "entries": {},
-   "last_bar": null,
+   "last_bar": "2026-12-02 14:35:00",
    "squared_off": false
   },
   "app_amv6c0fvlb31vd": {
    "positions": {},
-   "trades": [],
-   "realized": 0.0,
-   "entries": {},
-   "last_bar": null,
+   "trades": [
+    {
+     "sym": "VELJAN",
+     "side": "long",
+     "qty": 125,
+     "entry": 1989.5,
+     "t_entry": "2026-12-02 09:45:00",
+     "exit": 1990.6,
+     "t_exit": "2026-12-02 10:05:00",
+     "reason": "exit rule",
+     "pnl": -11.53,
+     "pnl_pct": 0.055
+    },
+    {
+     "sym": "AEGISLOG",
+     "side": "long",
+     "qty": 191,
+     "entry": 1302.66,
+     "t_entry": "2026-12-02 09:35:00",
+     "exit": 1340.73,
+     "t_exit": "2026-12-02 12:35:00",
+     "reason": "exit rule",
+     "pnl": 7120.25,
+     "pnl_pct": 2.923
+    },
+    {
+     "sym": "LAURUSLABS",
+     "side": "long",
+     "qty": 97,
+     "entry": 2553.01,
+     "t_entry": "2026-12-02 13:15:00",
+     "exit": 2561.59,
+     "t_exit": "2026-12-02 13:20:00",
+     "reason": "exit rule",
+     "pnl": 683.19,
+     "pnl_pct": 0.336
+    }
+   ],
+   "realized": 7791.9091424779745,
+   "entries": {
+    "AEGISLOG": 1,
+    "VELJAN": 1,
+    "LAURUSLABS": 1
+   },
+   "last_bar": "2026-12-02 14:35:00",
    "squared_off": false
   }
  }
