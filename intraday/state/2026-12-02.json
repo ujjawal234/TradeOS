@@ -1,43 +1,9 @@
 {
  "date": "2026-12-02",
- "done": false,
+ "done": true,
  "agents": {
   "app_aintematrend1": {
-   "positions": {
-    "BAJFINANCE": {
-     "sym": "BAJFINANCE",
-     "qty": 304,
-     "entry": 1083.22,
-     "t_entry": "2026-12-02 14:03:00",
-     "stop": 1077.8,
-     "target": null,
-     "best": 1083.6,
-     "hi_seen": 1087.6,
-     "lo_seen": 1076.0
-    },
-    "M&M": {
-     "sym": "M&M",
-     "qty": 96,
-     "entry": 3413.68,
-     "t_entry": "2026-12-02 14:06:00",
-     "stop": 3396.61,
-     "target": null,
-     "best": 3416.8,
-     "hi_seen": 3422.0,
-     "lo_seen": 3350.3
-    },
-    "TATASTEEL": {
-     "sym": "TATASTEEL",
-     "qty": 2042,
-     "entry": 161.57,
-     "t_entry": "2026-12-02 14:18:00",
-     "stop": 160.76,
-     "target": null,
-     "best": 161.63,
-     "hi_seen": 163.67,
-     "lo_seen": 160.21
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "KOTAKBANK",
@@ -170,9 +136,45 @@
      "reason": "stop",
      "pnl": 10184.98,
      "pnl_pct": 3.177
+    },
+    {
+     "sym": "TATASTEEL",
+     "side": "long",
+     "qty": 2042,
+     "entry": 161.57,
+     "t_entry": "2026-12-02 14:18:00",
+     "exit": 161.27,
+     "t_exit": "2026-12-02 14:48:00",
+     "reason": "exit rule",
+     "pnl": -814.99,
+     "pnl_pct": -0.187
+    },
+    {
+     "sym": "M&M",
+     "side": "long",
+     "qty": 96,
+     "entry": 3413.68,
+     "t_entry": "2026-12-02 14:06:00",
+     "exit": 3403.42,
+     "t_exit": "2026-12-02 14:57:00",
+     "reason": "exit rule",
+     "pnl": -1181.37,
+     "pnl_pct": -0.301
+    },
+    {
+     "sym": "BAJFINANCE",
+     "side": "long",
+     "qty": 304,
+     "entry": 1083.22,
+     "t_entry": "2026-12-02 14:03:00",
+     "exit": 1082.68,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": -360.65,
+     "pnl_pct": -0.05
     }
    ],
-   "realized": 2565.582539370479,
+   "realized": 504.656761558516,
    "entries": {
     "CIPLA": 1,
     "KOTAKBANK": 1,
@@ -186,56 +188,11 @@
     "M&M": 1,
     "TATASTEEL": 1
    },
-   "last_bar": "2026-12-02 14:39:00",
-   "squared_off": false
+   "last_bar": "2026-12-02 15:12:00",
+   "squared_off": true
   },
   "app_aintorblong01": {
-   "positions": {
-    "ADANIPORTS": {
-     "sym": "ADANIPORTS",
-     "qty": 132,
-     "entry": 1893.78,
-     "t_entry": "2026-12-02 09:50:00",
-     "stop": 1880.52,
-     "target": 1920.29,
-     "best": 1893.7786800000001,
-     "hi_seen": 1919.8,
-     "lo_seen": 1868.9
-    },
-    "M&M": {
-     "sym": "M&M",
-     "qty": 73,
-     "entry": 3402.68,
-     "t_entry": "2026-12-02 10:20:00",
-     "stop": 3378.86,
-     "target": 3450.32,
-     "best": 3402.6803999999997,
-     "hi_seen": 3422.0,
-     "lo_seen": 3350.3
-    },
-    "SHRIRAMFIN": {
-     "sym": "SHRIRAMFIN",
-     "qty": 271,
-     "entry": 921.78,
-     "t_entry": "2026-12-02 12:15:00",
-     "stop": 915.33,
-     "target": 934.69,
-     "best": 921.78432,
-     "hi_seen": 924.9,
-     "lo_seen": 905.35
-    },
-    "ASIANPAINT": {
-     "sym": "ASIANPAINT",
-     "qty": 97,
-     "entry": 2565.61,
-     "t_entry": "2026-12-02 13:10:00",
-     "stop": 2547.65,
-     "target": 2601.53,
-     "best": 2565.61302,
-     "hi_seen": 2573.3,
-     "lo_seen": 2512.7
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "MARUTI",
@@ -260,9 +217,57 @@
      "reason": "target",
      "pnl": 3347.04,
      "pnl_pct": 1.4
+    },
+    {
+     "sym": "SHRIRAMFIN",
+     "side": "long",
+     "qty": 271,
+     "entry": 921.78,
+     "t_entry": "2026-12-02 12:15:00",
+     "exit": 915.87,
+     "t_exit": "2026-12-02 15:00:00",
+     "reason": "exit rule",
+     "pnl": -1751.88,
+     "pnl_pct": -0.641
+    },
+    {
+     "sym": "ADANIPORTS",
+     "side": "long",
+     "qty": 132,
+     "entry": 1893.78,
+     "t_entry": "2026-12-02 09:50:00",
+     "exit": 1904.52,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 1267.14,
+     "pnl_pct": 0.567
+    },
+    {
+     "sym": "M&M",
+     "side": "long",
+     "qty": 73,
+     "entry": 3402.68,
+     "t_entry": "2026-12-02 10:20:00",
+     "exit": 3413.12,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 612.65,
+     "pnl_pct": 0.307
+    },
+    {
+     "sym": "ASIANPAINT",
+     "side": "long",
+     "qty": 97,
+     "entry": 2565.61,
+     "t_entry": "2026-12-02 13:10:00",
+     "exit": 2567.49,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 32.64,
+     "pnl_pct": 0.073
     }
    ],
-   "realized": 1309.7580066240378,
+   "realized": 1769.4180116090768,
    "entries": {
     "ADANIPORTS": 1,
     "MARUTI": 1,
@@ -271,66 +276,70 @@
     "SHRIRAMFIN": 1,
     "ASIANPAINT": 1
    },
-   "last_bar": "2026-12-02 14:35:00",
-   "squared_off": false
+   "last_bar": "2026-12-02 15:10:00",
+   "squared_off": true
   },
   "app_aintorbshort1": {
-   "positions": {
-    "BHARTIARTL": {
+   "positions": {},
+   "trades": [
+    {
      "sym": "BHARTIARTL",
-     "qty": -120,
+     "side": "short",
+     "qty": 120,
      "entry": 2067.69,
      "t_entry": "2026-12-02 09:45:00",
-     "stop": 2082.16,
-     "target": 2038.74,
-     "best": 2067.68638,
-     "hi_seen": 2098.4,
-     "lo_seen": 2050.2
+     "exit": 2048.41,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 2165.47,
+     "pnl_pct": 0.932
     },
-    "COALINDIA": {
+    {
      "sym": "COALINDIA",
-     "qty": -637,
+     "side": "short",
+     "qty": 637,
      "entry": 392.17,
      "t_entry": "2026-12-02 09:50:00",
-     "stop": 394.92,
-     "target": 386.68,
-     "best": 392.17155,
-     "hi_seen": 397.0,
-     "lo_seen": 390.1
+     "exit": 391.08,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 545.8,
+     "pnl_pct": 0.278
     },
-    "BAJAJFINSV": {
+    {
      "sym": "BAJAJFINSV",
-     "qty": -137,
+     "side": "short",
+     "qty": 137,
      "entry": 1819.64,
      "t_entry": "2026-12-02 09:55:00",
-     "stop": 1832.37,
-     "target": 1794.16,
-     "best": 1819.636,
-     "hi_seen": 1859.9,
-     "lo_seen": 1805.0
+     "exit": 1805.06,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 1848.36,
+     "pnl_pct": 0.801
     },
-    "ONGC": {
+    {
      "sym": "ONGC",
-     "qty": -1122,
+     "side": "short",
+     "qty": 1122,
      "entry": 222.63,
      "t_entry": "2026-12-02 10:00:00",
-     "stop": 224.18,
-     "target": 219.51,
-     "best": 222.625466,
-     "hi_seen": 225.8,
-     "lo_seen": 220.75
+     "exit": 221.29,
+     "t_exit": "2026-12-02 15:15:26",
+     "reason": "square-off",
+     "pnl": 1349.29,
+     "pnl_pct": 0.6
     }
-   },
-   "trades": [],
-   "realized": -299.1034643406,
+   ],
+   "realized": 5908.910416855427,
    "entries": {
     "BHARTIARTL": 1,
     "COALINDIA": 1,
     "BAJAJFINSV": 1,
     "ONGC": 1
    },
-   "last_bar": "2026-12-02 14:35:00",
-   "squared_off": false
+   "last_bar": "2026-12-02 15:10:00",
+   "squared_off": true
   },
   "app_amv26tvmw80lkt": {
    "positions": {},
@@ -345,8 +354,8 @@
    "trades": [],
    "realized": 0.0,
    "entries": {},
-   "last_bar": "2026-12-02 14:35:00",
-   "squared_off": false
+   "last_bar": "2026-12-02 15:25:00",
+   "squared_off": true
   },
   "app_amv6c0fvlb31vd": {
    "positions": {},
@@ -394,8 +403,8 @@
     "VELJAN": 1,
     "LAURUSLABS": 1
    },
-   "last_bar": "2026-12-02 14:35:00",
-   "squared_off": false
+   "last_bar": "2026-12-02 15:25:00",
+   "squared_off": true
   }
  }
 }
