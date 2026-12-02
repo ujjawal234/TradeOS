@@ -1,92 +1,92 @@
 {
- "generated": "2026-11-30",
- "start": "2026-05-24",
+ "generated": "2026-12-02",
+ "start": "2026-05-26",
  "adjusted": true,
  "source": "Yahoo Finance",
  "symbols": {
   "NIFTY": {
    "yahoo": "^NSEI",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "BANKNIFTY": {
    "yahoo": "^NSEBANK",
-   "rows": 128,
-   "first": "2026-05-25",
+   "rows": 127,
+   "first": "2026-05-26",
    "last": "2026-11-27"
   },
   "SENSEX": {
    "yahoo": "^BSESN",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYFIN": {
    "yahoo": "NIFTY_FIN_SERVICE.NS",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "INDIAVIX": {
    "yahoo": "^INDIAVIX",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYBANK": {
    "yahoo": "^NSEBANK",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYIT": {
    "yahoo": "^CNXIT",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYPHARMA": {
    "yahoo": "^CNXPHARMA",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYFMCG": {
    "yahoo": "^CNXFMCG",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYAUTO": {
    "yahoo": "^CNXAUTO",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYMETAL": {
    "yahoo": "^CNXMETAL",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYREALTY": {
    "yahoo": "^CNXREALTY",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYENERGY": {
    "yahoo": "^CNXENERGY",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYPSUBANK": {
    "yahoo": "^CNXPSUBANK",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYMEDIA": {
    "yahoo": "^CNXMEDIA",
@@ -96,39 +96,39 @@
   },
   "NIFTYINFRA": {
    "yahoo": "^CNXINFRA",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYNEXT50": {
    "yahoo": "^NSMIDCP",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTY100": {
    "yahoo": "^CNX100",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTY200": {
    "yahoo": "^CNX200",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTY500": {
    "yahoo": "^CRSLDX",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYMIDCAP50": {
    "yahoo": "^NSEMDCP50",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIFTYMIDCAP100": {
    "yahoo": "NIFTY_MIDCAP_100.NS",
@@ -150,21 +150,21 @@
   },
   "NIFTYPSE": {
    "yahoo": "^CNXPSE",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYMNC": {
    "yahoo": "^CNXMNC",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYCONSUMPTION": {
    "yahoo": "^CNXCONSUM",
-   "rows": 44,
+   "rows": 46,
    "first": "2026-09-23",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "NIFTYCOMMODITIES": {
    "yahoo": "^CNXCMDT",
@@ -216,146 +216,146 @@
   },
   "BSE100": {
    "yahoo": "BSE-100.BO",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "BSE500": {
    "yahoo": "BSE-500.BO",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "SPX": {
    "yahoo": "^GSPC",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "NASDAQ": {
    "yahoo": "^IXIC",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "DOWJONES": {
    "yahoo": "^DJI",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "RUSSELL2000": {
    "yahoo": "^RUT",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "USVIX": {
    "yahoo": "^VIX",
-   "rows": 101,
-   "first": "2026-05-25",
-   "last": "2026-10-14"
+   "rows": 134,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "NIKKEI": {
    "yahoo": "^N225",
-   "rows": 127,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 129,
+   "first": "2026-05-26",
+   "last": "2026-12-02"
   },
   "HANGSENG": {
    "yahoo": "^HSI",
-   "rows": 130,
+   "rows": 133,
    "first": "2026-05-26",
-   "last": "2026-11-27"
+   "last": "2026-12-02"
   },
   "SHANGHAI": {
    "yahoo": "000001.SS",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 130,
+   "first": "2026-05-26",
+   "last": "2026-12-02"
   },
   "KOSPI": {
    "yahoo": "^KS11",
-   "rows": 127,
+   "rows": 130,
    "first": "2026-05-26",
-   "last": "2026-11-27"
+   "last": "2026-12-02"
   },
   "TAIWAN": {
    "yahoo": "^TWII",
-   "rows": 128,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 130,
+   "first": "2026-05-26",
+   "last": "2026-12-02"
   },
   "FTSE100": {
    "yahoo": "^FTSE",
-   "rows": 134,
+   "rows": 135,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "DAX": {
    "yahoo": "^GDAXI",
-   "rows": 135,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 136,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "CAC40": {
    "yahoo": "^FCHI",
-   "rows": 135,
-   "first": "2026-05-25",
-   "last": "2026-11-27"
+   "rows": 136,
+   "first": "2026-05-26",
+   "last": "2026-12-01"
   },
   "EUROSTOXX50": {
    "yahoo": "^STOXX50E",
-   "rows": 134,
+   "rows": 136,
    "first": "2026-05-26",
-   "last": "2026-11-27"
+   "last": "2026-12-01"
   },
   "MSCI_EM": {
    "yahoo": "EEM",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "US10Y": {
    "yahoo": "^TNX",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "US2Y": {
    "yahoo": "^IRX",
-   "rows": 131,
+   "rows": 132,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   "DXY": {
    "yahoo": "DX-Y.NYB",
-   "rows": 131,
+   "rows": 133,
    "first": "2026-05-26",
-   "last": "2026-11-30"
+   "last": "2026-12-02"
   },
   "USDINR": {
    "yahoo": "INR=X",
-   "rows": 101,
-   "first": "2026-05-25",
+   "rows": 100,
+   "first": "2026-05-26",
    "last": "2026-10-13"
   },
   "EURINR": {
    "yahoo": "EURINR=X",
-   "rows": 103,
-   "first": "2026-05-25",
+   "rows": 102,
+   "first": "2026-05-26",
    "last": "2026-10-14"
   },
   "GBPINR": {
    "yahoo": "GBPINR=X",
-   "rows": 103,
-   "first": "2026-05-25",
+   "rows": 102,
+   "first": "2026-05-26",
    "last": "2026-10-14"
   },
   "JPYINR": {
    "yahoo": "JPYINR=X",
-   "rows": 120,
-   "first": "2026-05-25",
+   "rows": 119,
+   "first": "2026-05-26",
    "last": "2026-11-06"
   },
   "GOLD": {
@@ -396,22 +396,34 @@
   },
   "BITCOIN": {
    "yahoo": "BTC-USD",
-   "rows": 132,
-   "first": "2026-05-24",
+   "rows": 130,
+   "first": "2026-05-26",
    "last": "2026-10-02"
   },
   "ETHEREUM": {
    "yahoo": "ETH-USD",
-   "rows": 132,
-   "first": "2026-05-24",
+   "rows": 130,
+   "first": "2026-05-26",
    "last": "2026-10-02"
   }
  },
  "failed": {
+  "BANKNIFTY": "no data",
+  "NIFTYMEDIA": "no data",
+  "NIFTYMIDCAP100": "no data",
+  "NIFTYMIDSELECT": "no data",
+  "NIFTYSMALLCAP100": "no data",
+  "NIFTYCOMMODITIES": "no data",
+  "NIFTYSERVICES": "no data",
+  "NIFTYPVTBANK": "no data",
+  "NIFTYHEALTHCARE": "no data",
+  "NIFTYOILGAS": "no data",
+  "NIFTYCONSDURABLES": "no data",
+  "NIFTYCPSE": "no data",
   "NIFTYDIVOPPS50": "no data",
+  "BANKEX": "no data",
   "BSEMIDCAP": "no data",
   "BSESMALLCAP": "no data",
-  "USVIX": "no data",
   "USDINR": "no data",
   "EURINR": "no data",
   "GBPINR": "no data",
@@ -425,5 +437,5 @@
   "BITCOIN": "no data",
   "ETHEREUM": "no data"
  },
- "fetched_at": "2026-11-30T23:32:25Z"
+ "fetched_at": "2026-12-02T08:11:04Z"
 }
