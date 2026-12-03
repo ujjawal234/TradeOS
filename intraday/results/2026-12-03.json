@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-03",
+ "agents": [
+  {
+   "id": "app_aintematrend1",
+   "name": "EMA 9/21 trend above VWAP (3-min)",
+   "trades": 11,
+   "wins": 1,
+   "open": 0,
+   "pnl": -2471.24,
+   "return_pct": -0.247,
+   "trade_list": [
+    {
+     "sym": "ICICIBANK",
+     "side": "long",
+     "qty": 199,
+     "entry": 1655.53,
+     "t_entry": "2026-12-03 11:03:00",
+     "exit": 1654.07,
+     "t_exit": "2026-12-03 11:06:00",
+     "reason": "exit rule",
+     "pnl": -488.3,
+     "pnl_pct": -0.088
+    },
+    {
+     "sym": "NTPC",
+     "side": "long",
+     "qty": 1014,
+     "entry": 325.32,
+     "t_entry": "2026-12-03 10:57:00",
+     "exit": 324.98,
+     "t_exit": "2026-12-03 11:18:00",
+     "reason": "exit rule",
+     "pnl": -537.52,
+     "pnl_pct": -0.103
+    },
+    {
+     "sym": "SBIN",
+     "side": "long",
+     "qty": 293,
+     "entry": 1125.53,
+     "t_entry": "2026-12-03 11:06:00",
+     "exit": 1123.18,
+     "t_exit": "2026-12-03 11:21:00",
+     "reason": "exit rule",
+     "pnl": -887.58,
+     "pnl_pct": -0.209
+    },
+    {
+     "sym": "ASIANPAINT",
+     "side": "long",
+     "qty": 128,
+     "entry": 2572.11,
+     "t_entry": "2026-12-03 10:57:00",
+     "exit": 2567.19,
+     "t_exit": "2026-12-03 11:57:00",
+     "reason": "exit rule",
+     "pnl": -827.56,
+     "pnl_pct": -0.191
+    },
+    {
+     "sym": "NTPC",
+     "side": "long",
+     "qty": 1015,
+     "entry": 325.12,
+     "t_entry": "2026-12-03 11:54:00",
+     "exit": 324.59,
+     "t_exit": "2026-12-03 12:09:00",
+     "reason": "exit rule",
+     "pnl": -740.79,
+     "pnl_pct": -0.165
+    },
+    {
+     "sym": "INDIGO",
+     "side": "long",
+     "qty": 60,
+     "entry": 5460.09,
+     "t_entry": "2026-12-03 12:27:00",
+     "exit": 5446.41,
+     "t_exit": "2026-12-03 12:30:00",
+     "reason": "exit rule",
+     "pnl": -1017.09,
+     "pnl_pct": -0.251
+    },
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 233,
+     "entry": 1412.18,
+     "t_entry": "2026-12-03 13:09:00",
+     "exit": 1409.72,
+     "t_exit": "2026-12-03 13:12:00",
+     "reason": "exit rule",
+     "pnl": -770.9,
+     "pnl_pct": -0.174
+    },
+    {
+     "sym": "LT",
+     "side": "long",
+     "qty": 79,
+     "entry": 4136.73,
+     "t_entry": "2026-12-03 13:06:00",
+     "exit": 4128.27,
+     "t_exit": "2026-12-03 13:30:00",
+     "reason": "exit rule",
+     "pnl": -863.89,
+     "pnl_pct": -0.204
+    },
+    {
+     "sym": "BAJFINANCE",
+     "side": "long",
+     "qty": 305,
+     "entry": 1081.52,
+     "t_entry": "2026-12-03 13:39:00",
+     "exit": 1080.08,
+     "t_exit": "2026-12-03 13:48:00",
+     "reason": "exit rule",
+     "pnl": -635.79,
+     "pnl_pct": -0.133
+    },
+    {
+     "sym": "BSE",
+     "side": "long",
+     "qty": 81,
+     "entry": 4053.11,
+     "t_entry": "2026-12-03 13:12:00",
+     "exit": 4040.89,
+     "t_exit": "2026-12-03 14:06:25",
+     "reason": "stop",
+     "pnl": -1186.37,
+     "pnl_pct": -0.301
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "long",
+     "qty": 303,
+     "entry": 1087.22,
+     "t_entry": "2026-12-03 12:57:00",
+     "exit": 1105.98,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 5484.54,
+     "pnl_pct": 1.725
+    }
+   ]
+  },
+  {
+   "id": "app_aintorblong01",
+   "name": "Opening-range breakout long (5-min)",
+   "trades": 8,
+   "wins": 1,
+   "open": 0,
+   "pnl": -9629.92,
+   "return_pct": -0.963,
+   "trade_list": [
+    {
+     "sym": "ETERNAL",
+     "side": "long",
+     "qty": 663,
+     "entry": 376.78,
+     "t_entry": "2026-12-03 09:50:00",
+     "exit": 374.83,
+     "t_exit": "2026-12-03 10:05:00",
+     "reason": "exit rule",
+     "pnl": -1445.65,
+     "pnl_pct": -0.519
+    },
+    {
+     "sym": "DRREDDY",
+     "side": "long",
+     "qty": 180,
+     "entry": 1383.68,
+     "t_entry": "2026-12-03 09:50:00",
+     "exit": 1376.42,
+     "t_exit": "2026-12-03 10:40:00",
+     "reason": "exit rule",
+     "pnl": -1455.01,
+     "pnl_pct": -0.524
+    },
+    {
+     "sym": "BEL",
+     "side": "long",
+     "qty": 585,
+     "entry": 427.09,
+     "t_entry": "2026-12-03 10:05:00",
+     "exit": 425.21,
+     "t_exit": "2026-12-03 11:30:00",
+     "reason": "exit rule",
+     "pnl": -1246.49,
+     "pnl_pct": -0.439
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "long",
+     "qty": 228,
+     "entry": 1093.22,
+     "t_entry": "2026-12-03 11:10:00",
+     "exit": 1085.35,
+     "t_exit": "2026-12-03 11:48:25",
+     "reason": "stop",
+     "pnl": -1942.72,
+     "pnl_pct": -0.72
+    },
+    {
+     "sym": "BSE",
+     "side": "long",
+     "qty": 61,
+     "entry": 4067.71,
+     "t_entry": "2026-12-03 11:00:00",
+     "exit": 4038.43,
+     "t_exit": "2026-12-03 12:03:27",
+     "reason": "stop",
+     "pnl": -1934.29,
+     "pnl_pct": -0.72
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "side": "long",
+     "qty": 27,
+     "entry": 9210.84,
+     "t_entry": "2026-12-03 10:40:00",
+     "exit": 9178.16,
+     "t_exit": "2026-12-03 12:40:00",
+     "reason": "exit rule",
+     "pnl": -1031.2,
+     "pnl_pct": -0.355
+    },
+    {
+     "sym": "TATACONSUM",
+     "side": "long",
+     "qty": 221,
+     "entry": 1126.63,
+     "t_entry": "2026-12-03 11:50:00",
+     "exit": 1123.28,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": -890.56,
+     "pnl_pct": -0.298
+    },
+    {
+     "sym": "ONGC",
+     "side": "long",
+     "qty": 1122,
+     "entry": 222.69,
+     "t_entry": "2026-12-03 13:30:00",
+     "exit": 223.11,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 315.99,
+     "pnl_pct": 0.187
+    }
+   ]
+  },
+  {
+   "id": "app_aintorbshort1",
+   "name": "Opening-range breakdown short (5-min)",
+   "trades": 7,
+   "wins": 2,
+   "open": 0,
+   "pnl": -1970.33,
+   "return_pct": -0.197,
+   "trade_list": [
+    {
+     "sym": "NTPC",
+     "side": "short",
+     "qty": 773,
+     "entry": 323.29,
+     "t_entry": "2026-12-03 09:55:00",
+     "exit": 325.32,
+     "t_exit": "2026-12-03 10:55:00",
+     "reason": "exit rule",
+     "pnl": -1715.78,
+     "pnl_pct": -0.626
+    },
+    {
+     "sym": "TRENT",
+     "side": "short",
+     "qty": 73,
+     "entry": 3399.32,
+     "t_entry": "2026-12-03 09:50:00",
+     "exit": 3415.08,
+     "t_exit": "2026-12-03 11:05:00",
+     "reason": "exit rule",
+     "pnl": -1299.93,
+     "pnl_pct": -0.464
+    },
+    {
+     "sym": "MARUTI",
+     "side": "short",
+     "qty": 18,
+     "entry": 13559.29,
+     "t_entry": "2026-12-03 09:45:00",
+     "exit": 13568.71,
+     "t_exit": "2026-12-03 11:20:00",
+     "reason": "exit rule",
+     "pnl": -316.11,
+     "pnl_pct": -0.069
+    },
+    {
+     "sym": "BHARTIARTL",
+     "side": "short",
+     "qty": 123,
+     "entry": 2025.59,
+     "t_entry": "2026-12-03 11:05:00",
+     "exit": 2030.51,
+     "t_exit": "2026-12-03 13:35:00",
+     "reason": "exit rule",
+     "pnl": -754.34,
+     "pnl_pct": -0.243
+    },
+    {
+     "sym": "ICICIBANK",
+     "side": "short",
+     "qty": 151,
+     "entry": 1650.27,
+     "t_entry": "2026-12-03 09:45:00",
+     "exit": 1636.13,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 1986.7,
+     "pnl_pct": 0.857
+    },
+    {
+     "sym": "HCLTECH",
+     "side": "short",
+     "qty": 181,
+     "entry": 1380.92,
+     "t_entry": "2026-12-03 10:55:00",
+     "exit": 1378.88,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 220.16,
+     "pnl_pct": 0.148
+    },
+    {
+     "sym": "COALINDIA",
+     "side": "short",
+     "qty": 640,
+     "entry": 390.37,
+     "t_entry": "2026-12-03 11:25:00",
+     "exit": 390.28,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": -91.03,
+     "pnl_pct": 0.024
+    }
+   ]
+  },
+  {
+   "id": "app_amv26tvmw80lkt",
+   "name": "First-Bar Strength Long, 1-min, exit 9:20 (Nifty 50)",
+   "trades": 0,
+   "wins": 0,
+   "open": 0,
+   "pnl": 0.0,
+   "return_pct": 0.0,
+   "trade_list": []
+  },
+  {
+   "id": "app_amv6bzrax3dpdn",
+   "name": "Intraday Breakout Buyer (5-min)",
+   "trades": 3,
+   "wins": 1,
+   "open": 0,
+   "pnl": -217.01,
+   "return_pct": -0.009,
+   "trade_list": [
+    {
+     "sym": "DELTACORP",
+     "side": "long",
+     "qty": 3202,
+     "entry": 78.08,
+     "t_entry": "2026-12-03 09:35:00",
+     "exit": 78.71,
+     "t_exit": "2026-12-03 10:00:00",
+     "reason": "exit rule",
+     "pnl": 1880.26,
+     "pnl_pct": 0.812
+    },
+    {
+     "sym": "ETERNAL",
+     "side": "long",
+     "qty": 663,
+     "entry": 376.78,
+     "t_entry": "2026-12-03 09:50:00",
+     "exit": 374.83,
+     "t_exit": "2026-12-03 10:05:00",
+     "reason": "exit rule",
+     "pnl": -1445.65,
+     "pnl_pct": -0.519
+    },
+    {
+     "sym": "CPPLUS",
+     "side": "long",
+     "qty": 57,
+     "entry": 4333.07,
+     "t_entry": "2026-12-03 13:00:00",
+     "exit": 4324.23,
+     "t_exit": "2026-12-03 15:30:26",
+     "reason": "square-off",
+     "pnl": -651.64,
+     "pnl_pct": -0.204
+    }
+   ]
+  },
+  {
+   "id": "app_amv6c0fvlb31vd",
+   "name": "Intraday Breakout Buyer (5-min)",
+   "trades": 3,
+   "wins": 0,
+   "open": 0,
+   "pnl": -7655.69,
+   "return_pct": -0.306,
+   "trade_list": [
+    {
+     "sym": "VELJAN",
+     "side": "long",
+     "qty": 122,
+     "entry": 2045.31,
+     "t_entry": "2026-12-03 10:40:00",
+     "exit": 1999.6,
+     "t_exit": "2026-12-03 10:50:00",
+     "reason": "exit rule",
+     "pnl": -5724.66,
+     "pnl_pct": -2.235
+    },
+    {
+     "sym": "SAGILITY",
+     "side": "long",
+     "qty": 5684,
+     "entry": 43.98,
+     "t_entry": "2026-12-03 10:05:00",
+     "exit": 43.78,
+     "t_exit": "2026-12-03 11:40:00",
+     "reason": "exit rule",
+     "pnl": -1279.39,
+     "pnl_pct": -0.452
+    },
+    {
+     "sym": "CPPLUS",
+     "side": "long",
+     "qty": 57,
+     "entry": 4333.07,
+     "t_entry": "2026-12-03 13:00:00",
+     "exit": 4324.23,
+     "t_exit": "2026-12-03 15:30:26",
+     "reason": "square-off",
+     "pnl": -651.64,
+     "pnl_pct": -0.204
+    }
+   ]
+  }
+ ]
+}

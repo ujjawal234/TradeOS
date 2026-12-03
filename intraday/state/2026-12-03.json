@@ -1,32 +1,9 @@
 {
  "date": "2026-12-03",
- "done": false,
+ "done": true,
  "agents": {
   "app_aintematrend1": {
-   "positions": {
-    "MAXHEALTH": {
-     "sym": "MAXHEALTH",
-     "qty": 303,
-     "entry": 1087.22,
-     "t_entry": "2026-12-03 12:57:00",
-     "stop": 1088.63,
-     "target": null,
-     "best": 1095.2,
-     "hi_seen": 1096.0,
-     "lo_seen": 1047.0
-    },
-    "BSE": {
-     "sym": "BSE",
-     "qty": 81,
-     "entry": 4053.11,
-     "t_entry": "2026-12-03 13:12:00",
-     "stop": 4041.7,
-     "target": null,
-     "best": 4066.1,
-     "hi_seen": 4086.7,
-     "lo_seen": 3982.6
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "ICICIBANK",
@@ -135,9 +112,33 @@
      "reason": "exit rule",
      "pnl": -635.79,
      "pnl_pct": -0.133
+    },
+    {
+     "sym": "BSE",
+     "side": "long",
+     "qty": 81,
+     "entry": 4053.11,
+     "t_entry": "2026-12-03 13:12:00",
+     "exit": 4040.89,
+     "t_exit": "2026-12-03 14:06:25",
+     "reason": "stop",
+     "pnl": -1186.37,
+     "pnl_pct": -0.301
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "long",
+     "qty": 303,
+     "entry": 1087.22,
+     "t_entry": "2026-12-03 12:57:00",
+     "exit": 1105.98,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 5484.54,
+     "pnl_pct": 1.725
     }
    ],
-   "realized": -6966.729113765909,
+   "realized": -2471.237510387955,
    "entries": {
     "ASIANPAINT": 1,
     "NTPC": 2,
@@ -150,34 +151,11 @@
     "BSE": 1,
     "BAJFINANCE": 1
    },
-   "last_bar": "2026-12-03 13:57:00",
-   "squared_off": false
+   "last_bar": "2026-12-03 15:12:00",
+   "squared_off": true
   },
   "app_aintorblong01": {
-   "positions": {
-    "TATACONSUM": {
-     "sym": "TATACONSUM",
-     "qty": 221,
-     "entry": 1126.63,
-     "t_entry": "2026-12-03 11:50:00",
-     "stop": 1118.74,
-     "target": 1142.4,
-     "best": 1126.62528,
-     "hi_seen": 1130.9,
-     "lo_seen": 1110.3
-    },
-    "ONGC": {
-     "sym": "ONGC",
-     "qty": 1122,
-     "entry": 222.69,
-     "t_entry": "2026-12-03 13:30:00",
-     "stop": 221.14,
-     "target": 225.81,
-     "best": 222.69453000000001,
-     "hi_seen": 223.3,
-     "lo_seen": 220.62
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "ETERNAL",
@@ -250,9 +228,33 @@
      "reason": "exit rule",
      "pnl": -1031.2,
      "pnl_pct": -0.355
+    },
+    {
+     "sym": "TATACONSUM",
+     "side": "long",
+     "qty": 221,
+     "entry": 1126.63,
+     "t_entry": "2026-12-03 11:50:00",
+     "exit": 1123.28,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": -890.56,
+     "pnl_pct": -0.298
+    },
+    {
+     "sym": "ONGC",
+     "side": "long",
+     "qty": 1122,
+     "entry": 222.69,
+     "t_entry": "2026-12-03 13:30:00",
+     "exit": 223.11,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 315.99,
+     "pnl_pct": 0.187
     }
    ],
-   "realized": -9205.005188353978,
+   "realized": -9629.919168285971,
    "entries": {
     "ETERNAL": 1,
     "DRREDDY": 1,
@@ -263,45 +265,11 @@
     "TATACONSUM": 1,
     "ONGC": 1
    },
-   "last_bar": "2026-12-03 13:55:00",
-   "squared_off": false
+   "last_bar": "2026-12-03 15:10:00",
+   "squared_off": true
   },
   "app_aintorbshort1": {
-   "positions": {
-    "ICICIBANK": {
-     "sym": "ICICIBANK",
-     "qty": -151,
-     "entry": 1650.27,
-     "t_entry": "2026-12-03 09:45:00",
-     "stop": 1661.82,
-     "target": 1627.17,
-     "best": 1650.26988,
-     "hi_seen": 1668.8,
-     "lo_seen": 1636.8
-    },
-    "HCLTECH": {
-     "sym": "HCLTECH",
-     "qty": -181,
-     "entry": 1380.92,
-     "t_entry": "2026-12-03 10:55:00",
-     "stop": 1390.59,
-     "target": 1361.59,
-     "best": 1380.9237600000001,
-     "hi_seen": 1413.3,
-     "lo_seen": 1369.2
-    },
-    "COALINDIA": {
-     "sym": "COALINDIA",
-     "qty": -640,
-     "entry": 390.37,
-     "t_entry": "2026-12-03 11:25:00",
-     "stop": 393.1,
-     "target": 384.91,
-     "best": 390.37191,
-     "hi_seen": 395.5,
-     "lo_seen": 388.7
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "NTPC",
@@ -350,9 +318,45 @@
      "reason": "exit rule",
      "pnl": -754.34,
      "pnl_pct": -0.243
+    },
+    {
+     "sym": "ICICIBANK",
+     "side": "short",
+     "qty": 151,
+     "entry": 1650.27,
+     "t_entry": "2026-12-03 09:45:00",
+     "exit": 1636.13,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 1986.7,
+     "pnl_pct": 0.857
+    },
+    {
+     "sym": "HCLTECH",
+     "side": "short",
+     "qty": 181,
+     "entry": 1380.92,
+     "t_entry": "2026-12-03 10:55:00",
+     "exit": 1378.88,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": 220.16,
+     "pnl_pct": 0.148
+    },
+    {
+     "sym": "COALINDIA",
+     "side": "short",
+     "qty": 640,
+     "entry": 390.37,
+     "t_entry": "2026-12-03 11:25:00",
+     "exit": 390.28,
+     "t_exit": "2026-12-03 15:15:27",
+     "reason": "square-off",
+     "pnl": -91.03,
+     "pnl_pct": 0.024
     }
    ],
-   "realized": -4310.841918223929,
+   "realized": -1970.3268938478593,
    "entries": {
     "ICICIBANK": 1,
     "MARUTI": 1,
@@ -362,8 +366,8 @@
     "BHARTIARTL": 1,
     "COALINDIA": 1
    },
-   "last_bar": "2026-12-03 13:55:00",
-   "squared_off": false
+   "last_bar": "2026-12-03 15:10:00",
+   "squared_off": true
   },
   "app_amv26tvmw80lkt": {
    "positions": {},
@@ -374,19 +378,7 @@
    "squared_off": true
   },
   "app_amv6bzrax3dpdn": {
-   "positions": {
-    "CPPLUS": {
-     "sym": "CPPLUS",
-     "qty": 57,
-     "entry": 4333.07,
-     "t_entry": "2026-12-03 13:00:00",
-     "stop": null,
-     "target": null,
-     "best": 4333.06644,
-     "hi_seen": 4341.0,
-     "lo_seen": 4261.0
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "DELTACORP",
@@ -411,31 +403,31 @@
      "reason": "exit rule",
      "pnl": -1445.65,
      "pnl_pct": -0.519
+    },
+    {
+     "sym": "CPPLUS",
+     "side": "long",
+     "qty": 57,
+     "entry": 4333.07,
+     "t_entry": "2026-12-03 13:00:00",
+     "exit": 4324.23,
+     "t_exit": "2026-12-03 15:30:26",
+     "reason": "square-off",
+     "pnl": -651.64,
+     "pnl_pct": -0.204
     }
    ],
-   "realized": 360.5284749924557,
+   "realized": -217.01208316551754,
    "entries": {
     "DELTACORP": 1,
     "ETERNAL": 1,
     "CPPLUS": 1
    },
-   "last_bar": "2026-12-03 13:55:00",
-   "squared_off": false
+   "last_bar": "2026-12-03 15:25:00",
+   "squared_off": true
   },
   "app_amv6c0fvlb31vd": {
-   "positions": {
-    "CPPLUS": {
-     "sym": "CPPLUS",
-     "qty": 57,
-     "entry": 4333.07,
-     "t_entry": "2026-12-03 13:00:00",
-     "stop": null,
-     "target": null,
-     "best": 4333.06644,
-     "hi_seen": 4341.0,
-     "lo_seen": 4261.0
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "VELJAN",
@@ -460,16 +452,28 @@
      "reason": "exit rule",
      "pnl": -1279.39,
      "pnl_pct": -0.452
+    },
+    {
+     "sym": "CPPLUS",
+     "side": "long",
+     "qty": 57,
+     "entry": 4333.07,
+     "t_entry": "2026-12-03 13:00:00",
+     "exit": 4324.23,
+     "t_exit": "2026-12-03 15:30:26",
+     "reason": "square-off",
+     "pnl": -651.64,
+     "pnl_pct": -0.204
     }
    ],
-   "realized": -7078.147990179166,
+   "realized": -7655.68854833714,
    "entries": {
     "SAGILITY": 1,
     "VELJAN": 1,
     "CPPLUS": 1
    },
-   "last_bar": "2026-12-03 13:55:00",
-   "squared_off": false
+   "last_bar": "2026-12-03 15:25:00",
+   "squared_off": true
   }
  }
 }
