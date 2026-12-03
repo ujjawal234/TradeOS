@@ -1,17 +1,13 @@
 {
- "asof": "2026-12-01",
+ "asof": "2026-12-03",
  "days": 131,
- "days_used": 130,
+ "days_used": 131,
  "download": {
-  "new_files": 1,
-  "not_available": {
-   "http 404": 1
-  },
+  "new_files": 2,
+  "not_available": {},
   "bse": {
    "new_files": 1,
-   "not_available": {
-    "bad file ParserError: Error tokenizing data. C error: Expected 1 fields in line 7, saw 7\n": 1
-   }
+   "not_available": {}
   }
  },
  "underlyings": 233,
@@ -25,68 +21,68 @@
   "SENSEX",
   "SENSEX50"
  ],
- "bundle_bytes": 4653515,
+ "bundle_bytes": 4686491,
  "bundles": 2,
  "largest": [
   [
    "NIFTY.c",
-   54934
+   55718
   ],
   [
    "NIFTYNXT50.c",
-   53923
+   54307
   ],
   [
    "BANKNIFTY.c",
-   52020
+   52405
   ],
   [
    "MIDCPNIFTY.c",
-   47949
+   48279
   ],
   [
    "SENSEX.c",
-   46888
+   47159
   ],
   [
    "FINNIFTY.c",
-   42435
+   43327
   ],
   [
    "BOSCHLTD.c",
-   25639
+   25838
   ],
   [
    "PAGEIND.c",
-   24790
+   25088
   ],
   [
    "SHREECEM.c",
-   24539
+   24730
   ],
   [
    "SOLARINDS.c",
-   24503
+   24566
   ],
   [
    "MARUTI.c",
-   24012
-  ],
-  [
-   "BAJAJ-AUTO.c",
-   23375
+   24195
   ],
   [
    "ULTRACEMCO.c",
-   23367
+   23610
+  ],
+  [
+   "BAJAJ-AUTO.c",
+   23557
   ],
   [
    "POLYCAB.c",
-   22757
+   23071
   ],
   [
    "APOLLOHOSP.c",
-   22704
+   22909
   ]
  ],
  "debug": {},
