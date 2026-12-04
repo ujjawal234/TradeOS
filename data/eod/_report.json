@@ -1,36 +1,41 @@
 {
  "asof": "2026-12-03",
- "first": "2026-05-27",
- "sessions": 131,
- "nse": 3272,
+ "first": "2026-05-29",
+ "sessions": 130,
+ "nse": 3291,
  "bse_only": 2408,
- "rows": 631454,
- "bytes": 11753409,
+ "rows": 628682,
+ "bytes": 11696512,
  "download": {
   "NSE": {
-   "new_files": 1,
-   "checked": 3
+   "new_files": 0,
+   "checked": 4
   },
   "BSE": {
    "new_files": 1,
-   "checked": 3
+   "checked": 4
   }
  },
  "corporate_actions": {
-  "files": 131,
-  "new": 1,
+  "files": 130,
+  "new": 0,
   "not_available": {},
-  "records": 4101,
-  "dividends": 1267,
-  "ratio_applied": 31,
-  "outside_data": 272,
+  "records": 4069,
+  "dividends": 1253,
+  "ratio_applied": 29,
+  "outside_data": 285,
   "ratio_rejected": 14,
   "inferred_splits": 14,
   "demergers": 3,
   "rights": 15
  },
- "symbol_change_rows_moved": 1181,
+ "symbol_change_rows_moved": 0,
  "big_moves_left": [
+  [
+   "ABCAP",
+   "2026-10-07",
+   0.093
+  ],
   [
    "ANANDRATHI",
    "2026-06-03",
