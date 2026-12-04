@@ -1,52 +1,11 @@
 {
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "companies": 497,
  "of": 502,
- "new_quarters": 0,
- "errors": 79,
- "error_examples": [
-  {
-   "sym": "ABB",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ABBOTINDIA",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AARTIIND",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ABCAPITAL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ABREL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AAVAS",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AEGISLOG",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ADANIPOWER",
-   "new": 0,
-   "err": "list http 403"
-  }
- ],
+ "new_quarters": 1,
+ "errors": 0,
+ "error_examples": [],
  "profiles": 504,
- "minutes": 9.0,
- "hot": 7
+ "minutes": 0.8,
+ "hot": 17
 }
