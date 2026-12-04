@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-04",
+ "done": true,
+ "agents": {
+  "app_aintematrend1": {
+   "positions": {},
+   "trades": [
+    {
+     "sym": "BHARTIARTL",
+     "side": "long",
+     "qty": 160,
+     "entry": 2053.91,
+     "t_entry": "2026-12-04 11:33:00",
+     "exit": 2049.59,
+     "t_exit": "2026-12-04 11:39:00",
+     "reason": "exit rule",
+     "pnl": -888.17,
+     "pnl_pct": -0.21
+    },
+    {
+     "sym": "WIPRO",
+     "side": "long",
+     "qty": 1714,
+     "entry": 192.52,
+     "t_entry": "2026-12-04 11:48:00",
+     "exit": 192.22,
+     "t_exit": "2026-12-04 11:54:00",
+     "reason": "exit rule",
+     "pnl": -709.39,
+     "pnl_pct": -0.155
+    },
+    {
+     "sym": "TCS",
+     "side": "long",
+     "qty": 129,
+     "entry": 2541.91,
+     "t_entry": "2026-12-04 11:36:00",
+     "exit": 2538.76,
+     "t_exit": "2026-12-04 12:17:00",
+     "reason": "stop",
+     "pnl": -602.7,
+     "pnl_pct": -0.124
+    },
+    {
+     "sym": "TATASTEEL",
+     "side": "long",
+     "qty": 2061,
+     "entry": 160.07,
+     "t_entry": "2026-12-04 11:36:00",
+     "exit": 159.85,
+     "t_exit": "2026-12-04 12:51:00",
+     "reason": "exit rule",
+     "pnl": -655.29,
+     "pnl_pct": -0.139
+    },
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 226,
+     "entry": 1455.69,
+     "t_entry": "2026-12-04 12:06:00",
+     "exit": 1454.61,
+     "t_exit": "2026-12-04 12:54:00",
+     "reason": "exit rule",
+     "pnl": -441.61,
+     "pnl_pct": -0.074
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "long",
+     "qty": 303,
+     "entry": 1085.82,
+     "t_entry": "2026-12-04 12:57:00",
+     "exit": 1082.74,
+     "t_exit": "2026-12-04 13:17:00",
+     "reason": "stop",
+     "pnl": -1129.33,
+     "pnl_pct": -0.283
+    },
+    {
+     "sym": "KOTAKBANK",
+     "side": "long",
+     "qty": 620,
+     "entry": 531.76,
+     "t_entry": "2026-12-04 13:18:00",
+     "exit": 529.79,
+     "t_exit": "2026-12-04 13:36:00",
+     "reason": "exit rule",
+     "pnl": -1416.34,
+     "pnl_pct": -0.37
+    },
+    {
+     "sym": "NESTLEIND",
+     "side": "long",
+     "qty": 253,
+     "entry": 1301.16,
+     "t_entry": "2026-12-04 12:21:00",
+     "exit": 1300.74,
+     "t_exit": "2026-12-04 14:12:00",
+     "reason": "exit rule",
+     "pnl": -303.79,
+     "pnl_pct": -0.032
+    },
+    {
+     "sym": "SBILIFE",
+     "side": "long",
+     "qty": 180,
+     "entry": 1832.67,
+     "t_entry": "2026-12-04 13:36:00",
+     "exit": 1827.03,
+     "t_exit": "2026-12-04 14:21:00",
+     "reason": "exit rule",
+     "pnl": -1212.01,
+     "pnl_pct": -0.307
+    },
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 226,
+     "entry": 1456.79,
+     "t_entry": "2026-12-04 14:15:00",
+     "exit": 1450.61,
+     "t_exit": "2026-12-04 14:21:00",
+     "reason": "exit rule",
+     "pnl": -1593.84,
+     "pnl_pct": -0.424
+    },
+    {
+     "sym": "BEL",
+     "side": "long",
+     "qty": 785,
+     "entry": 420.13,
+     "t_entry": "2026-12-04 14:24:00",
+     "exit": 419.02,
+     "t_exit": "2026-12-04 14:33:00",
+     "reason": "exit rule",
+     "pnl": -1071.96,
+     "pnl_pct": -0.265
+    },
+    {
+     "sym": "TATASTEEL",
+     "side": "long",
+     "qty": 2061,
+     "entry": 160.1,
+     "t_entry": "2026-12-04 12:57:00",
+     "exit": 161.5,
+     "t_exit": "2026-12-04 15:15:00",
+     "reason": "square-off",
+     "pnl": 2681.8,
+     "pnl_pct": 0.873
+    }
+   ],
+   "realized": -7342.6280146570625,
+   "entries": {
+    "BHARTIARTL": 1,
+    "TCS": 1,
+    "TATASTEEL": 2,
+    "WIPRO": 1,
+    "AXISBANK": 2,
+    "NESTLEIND": 1,
+    "MAXHEALTH": 1,
+    "KOTAKBANK": 1,
+    "SBILIFE": 1,
+    "BEL": 1
+   },
+   "last_bar": "2026-12-04 15:12:00",
+   "squared_off": true
+  },
+  "app_aintorblong01": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-04 15:10:00",
+   "squared_off": true
+  },
+  "app_aintorbshort1": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-04 15:10:00",
+   "squared_off": true
+  },
+  "app_amv26tvmw80lkt": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-04 10:15:00",
+   "squared_off": true
+  },
+  "app_amv6bzrax3dpdn": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-04 15:20:00",
+   "squared_off": false
+  },
+  "app_amv6c0fvlb31vd": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-04 15:20:00",
+   "squared_off": false
+  }
+ }
+}
