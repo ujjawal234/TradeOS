@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "lists_fetched": {
   "nifty50": true,
   "nifty200": true,
@@ -1702,14 +1702,6 @@
   },
   "HEGAM": {
    "name": "HEG Advanced Materials Ltd.",
-   "industry": "Capital Goods",
-   "nifty500": true,
-   "nifty50": false,
-   "nifty200": false,
-   "fno": false
-  },
-  "HEGRAPHITE": {
-   "name": "HEG Ltd.",
    "industry": "Capital Goods",
    "nifty500": true,
    "nifty50": false,

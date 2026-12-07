@@ -1,13 +1,12 @@
 {
- "at": "2026-12-04T19:20:31Z",
+ "at": "2026-12-07T23:58:16Z",
  "symbols": 70,
- "failed": 17,
+ "failed": 16,
  "errors": {
   "NIFTYDIVOPPS50": "no data",
   "BSEMIDCAP": "no data",
   "BSESMALLCAP": "no data",
   "USVIX": "no data",
-  "EUROSTOXX50": "no data",
   "USDINR": "no data",
   "EURINR": "no data",
   "GBPINR": "no data",
