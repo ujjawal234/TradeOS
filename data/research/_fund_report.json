@@ -3,50 +3,9 @@
  "companies": 496,
  "of": 501,
  "new_quarters": 0,
- "errors": 116,
- "error_examples": [
-  {
-   "sym": "FORTIS",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "FIVESTAR",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "FLUOROCHEM",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "FINCABLES",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "FEDERALBNK",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "FSL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "GAIL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "GABRIEL",
-   "new": 0,
-   "err": "list http 403"
-  }
- ],
+ "errors": 0,
+ "error_examples": [],
  "profiles": 504,
- "minutes": 5.9,
- "hot": 23
+ "minutes": 0.3,
+ "hot": 27
 }
