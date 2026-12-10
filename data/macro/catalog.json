@@ -215,13 +215,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-01",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
   "last": 3.89,
   "prev": 3.89,
   "chg_3m": 0.26,
   "chg_12m": 0.25,
-  "n": 8011
+  "n": 8012
  },
  "US_2Y": {
   "name": "US 2-year Treasury yield",
@@ -231,13 +231,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
-  "last": 4.79,
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
+  "last": 4.83,
   "prev": 4.79,
-  "chg_3m": 0.23,
-  "chg_12m": 1.27,
-  "n": 5486
+  "chg_3m": 0.2,
+  "chg_12m": 1.31,
+  "n": 5487
  },
  "US_10Y_YIELD": {
   "name": "US 10-year Treasury yield",
@@ -247,13 +247,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
   "last": 5.01,
   "prev": 5.01,
-  "chg_3m": 0.06,
+  "chg_3m": 0.05,
   "chg_12m": 0.82,
-  "n": 5486
+  "n": 5487
  },
  "US_CURVE_10_2": {
   "name": "US yield curve 10y minus 2y",
@@ -263,13 +263,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-08",
-  "last_known": "2026-12-09",
-  "last": 0.18,
-  "prev": 0.22,
-  "chg_3m": -0.15,
-  "chg_12m": -0.49,
-  "n": 5487
+  "last_period": "2026-12-09",
+  "last_known": "2026-12-10",
+  "last": 0.14,
+  "prev": 0.18,
+  "chg_3m": -0.19,
+  "chg_12m": -0.53,
+  "n": 5488
  },
  "US_REAL_10Y": {
   "name": "US 10-year real yield (TIPS)",
@@ -279,13 +279,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
-  "last": 2.89,
-  "prev": 2.9,
-  "chg_3m": 0.34,
-  "chg_12m": 0.96,
-  "n": 5486
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
+  "last": 2.88,
+  "prev": 2.89,
+  "chg_3m": 0.28,
+  "chg_12m": 0.95,
+  "n": 5487
  },
  "US_BREAKEVEN_10Y": {
   "name": "US 10-year breakeven inflation",
@@ -295,13 +295,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-08",
-  "last_known": "2026-12-09",
-  "last": 2.13,
-  "prev": 2.12,
-  "chg_3m": -0.23,
-  "chg_12m": -0.13,
-  "n": 5487
+  "last_period": "2026-12-09",
+  "last_known": "2026-12-10",
+  "last": 2.11,
+  "prev": 2.13,
+  "chg_3m": -0.25,
+  "chg_12m": -0.15,
+  "n": 5488
  },
  "US_HY_SPREAD": {
   "name": "US high-yield credit spread",
@@ -311,13 +311,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2023-12-11",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
-  "last": 3.63,
-  "prev": 3.55,
-  "chg_3m": 0.93,
-  "chg_12m": 0.72,
-  "n": 784
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
+  "last": 3.6,
+  "prev": 3.63,
+  "chg_3m": 0.95,
+  "chg_12m": 0.69,
+  "n": 785
  },
  "US_IG_SPREAD": {
   "name": "US investment-grade credit spread",
@@ -327,13 +327,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2023-12-11",
-  "last_period": "2026-12-07",
-  "last_known": "2026-12-08",
-  "last": 0.96,
-  "prev": 0.94,
-  "chg_3m": 0.16,
-  "chg_12m": 0.16,
-  "n": 783
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
+  "last": 0.95,
+  "prev": 0.96,
+  "chg_3m": 0.15,
+  "chg_12m": 0.15,
+  "n": 784
  },
  "USD_BROAD": {
   "name": "US dollar, broad trade-weighted index",
@@ -359,13 +359,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-04",
-  "last_period": "2026-12-01",
-  "last_known": "2026-12-02",
-  "last": 98.28,
-  "prev": 99.13,
-  "chg_3m": -3.96,
-  "chg_12m": 33.86,
-  "n": 5485
+  "last_period": "2026-12-08",
+  "last_known": "2026-12-09",
+  "last": 101.36,
+  "prev": 95.19,
+  "chg_3m": -16.7,
+  "chg_12m": 39.25,
+  "n": 5490
  },
  "US_FIN_STRESS": {
   "name": "St. Louis Fed financial stress index (0 = normal)",
@@ -375,13 +375,13 @@
   "group": "global",
   "lag_days": 3,
   "first": "2005-01-07",
-  "last_period": "2026-11-27",
-  "last_known": "2026-11-30",
-  "last": -0.143,
-  "prev": -0.069,
-  "chg_3m": 0.706,
-  "chg_12m": 0.237,
-  "n": 1143
+  "last_period": "2026-12-04",
+  "last_known": "2026-12-07",
+  "last": -0.452,
+  "prev": -0.142,
+  "chg_3m": 0.338,
+  "chg_12m": -0.031,
+  "n": 1144
  },
  "US_CPI_YOY": {
   "name": "US CPI inflation (y/y)",
@@ -535,13 +535,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-01",
-  "last_period": "2026-12-08",
-  "last_known": "2026-12-09",
+  "last_period": "2026-12-09",
+  "last_known": "2026-12-10",
   "last": 2.5,
   "prev": 2.5,
   "chg_3m": 0.25,
   "chg_12m": 0.5,
-  "n": 8012
+  "n": 8013
  },
  "JP_10Y": {
   "name": "Japan 10-year yield (monthly)",
