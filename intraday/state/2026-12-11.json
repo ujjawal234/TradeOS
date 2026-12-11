@@ -1,0 +1,407 @@
+{
+ "date": "2026-12-11",
+ "done": false,
+ "agents": {
+  "app_aintematrend1": {
+   "positions": {
+    "BSE": {
+     "sym": "BSE",
+     "qty": 82,
+     "entry": 4012.4,
+     "t_entry": "2026-12-11 11:00:00",
+     "stop": 4059.89,
+     "target": null,
+     "best": 4084.4,
+     "hi_seen": 4084.4,
+     "lo_seen": 3965.9
+    },
+    "NTPC": {
+     "sym": "NTPC",
+     "qty": 1031,
+     "entry": 320.06,
+     "t_entry": "2026-12-11 11:30:00",
+     "stop": 318.48,
+     "target": null,
+     "best": 320.4,
+     "hi_seen": 321.95,
+     "lo_seen": 312.35
+    },
+    "HDFCLIFE": {
+     "sym": "HDFCLIFE",
+     "qty": 568,
+     "entry": 580.07,
+     "t_entry": "2026-12-11 11:33:00",
+     "stop": 577.17,
+     "target": null,
+     "best": 580.25,
+     "hi_seen": 585.1,
+     "lo_seen": 573.2
+    }
+   },
+   "trades": [
+    {
+     "sym": "SBILIFE",
+     "side": "long",
+     "qty": 184,
+     "entry": 1785.46,
+     "t_entry": "2026-12-11 10:21:00",
+     "exit": 1779.74,
+     "t_exit": "2026-12-11 10:27:00",
+     "reason": "exit rule",
+     "pnl": -1248.55,
+     "pnl_pct": -0.32
+    },
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 32,
+     "entry": 10282.06,
+     "t_entry": "2026-12-11 10:33:00",
+     "exit": 10228.95,
+     "t_exit": "2026-12-11 10:39:00",
+     "reason": "exit rule",
+     "pnl": -1896.3,
+     "pnl_pct": -0.516
+    },
+    {
+     "sym": "BSE",
+     "side": "long",
+     "qty": 82,
+     "entry": 4003.8,
+     "t_entry": "2026-12-11 10:45:00",
+     "exit": 3998.5,
+     "t_exit": "2026-12-11 10:54:00",
+     "reason": "exit rule",
+     "pnl": -631.45,
+     "pnl_pct": -0.132
+    },
+    {
+     "sym": "JSWSTEEL",
+     "side": "long",
+     "qty": 252,
+     "entry": 1305.16,
+     "t_entry": "2026-12-11 10:57:00",
+     "exit": 1302.74,
+     "t_exit": "2026-12-11 11:18:00",
+     "reason": "exit rule",
+     "pnl": -807.15,
+     "pnl_pct": -0.185
+    },
+    {
+     "sym": "JIOFIN",
+     "side": "long",
+     "qty": 1552,
+     "entry": 212.52,
+     "t_entry": "2026-12-11 11:00:00",
+     "exit": 211.82,
+     "t_exit": "2026-12-11 11:27:00",
+     "reason": "exit rule",
+     "pnl": -1287.65,
+     "pnl_pct": -0.33
+    },
+    {
+     "sym": "SUNPHARMA",
+     "side": "long",
+     "qty": 171,
+     "entry": 1921.18,
+     "t_entry": "2026-12-11 11:24:00",
+     "exit": 1919.62,
+     "t_exit": "2026-12-11 11:27:00",
+     "reason": "exit rule",
+     "pnl": -464.48,
+     "pnl_pct": -0.081
+    }
+   ],
+   "realized": -6632.119747122471,
+   "entries": {
+    "SBILIFE": 1,
+    "BAJAJ-AUTO": 1,
+    "BSE": 2,
+    "JSWSTEEL": 1,
+    "JIOFIN": 1,
+    "SUNPHARMA": 1,
+    "NTPC": 1,
+    "HDFCLIFE": 1
+   },
+   "last_bar": "2026-12-11 11:39:00",
+   "squared_off": false
+  },
+  "app_aintorblong01": {
+   "positions": {
+    "KOTAKBANK": {
+     "sym": "KOTAKBANK",
+     "qty": 489,
+     "entry": 510.85,
+     "t_entry": "2026-12-11 10:25:00",
+     "stop": 507.28,
+     "target": 518.0,
+     "best": 510.85215,
+     "hi_seen": 513.5,
+     "lo_seen": 504.5
+    },
+    "POWERGRID": {
+     "sym": "POWERGRID",
+     "qty": 939,
+     "entry": 266.15,
+     "t_entry": "2026-12-11 10:45:00",
+     "stop": 264.29,
+     "target": 269.88,
+     "best": 266.15322000000003,
+     "hi_seen": 266.8,
+     "lo_seen": 262.0
+    },
+    "BSE": {
+     "sym": "BSE",
+     "qty": 62,
+     "entry": 4029.41,
+     "t_entry": "2026-12-11 11:15:00",
+     "stop": 4001.2,
+     "target": 4085.82,
+     "best": 4029.4057199999997,
+     "hi_seen": 4084.4,
+     "lo_seen": 3965.9
+    },
+    "BEL": {
+     "sym": "BEL",
+     "qty": 594,
+     "entry": 420.78,
+     "t_entry": "2026-12-11 11:35:00",
+     "stop": 417.84,
+     "target": 426.68,
+     "best": 420.78414,
+     "hi_seen": 421.9,
+     "lo_seen": 416.6
+    }
+   },
+   "trades": [
+    {
+     "sym": "APOLLOHOSP",
+     "side": "long",
+     "qty": 26,
+     "entry": 9414.88,
+     "t_entry": "2026-12-11 09:45:00",
+     "exit": 9362.13,
+     "t_exit": "2026-12-11 09:50:00",
+     "reason": "exit rule",
+     "pnl": -1518.03,
+     "pnl_pct": -0.56
+    },
+    {
+     "sym": "SBILIFE",
+     "side": "long",
+     "qty": 139,
+     "entry": 1792.16,
+     "t_entry": "2026-12-11 09:45:00",
+     "exit": 1783.94,
+     "t_exit": "2026-12-11 09:55:00",
+     "reason": "exit rule",
+     "pnl": -1291.27,
+     "pnl_pct": -0.458
+    },
+    {
+     "sym": "MARUTI",
+     "side": "long",
+     "qty": 18,
+     "entry": 13749.75,
+     "t_entry": "2026-12-11 09:55:00",
+     "exit": 13695.26,
+     "t_exit": "2026-12-11 10:20:00",
+     "reason": "exit rule",
+     "pnl": -1129.02,
+     "pnl_pct": -0.396
+    },
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 24,
+     "entry": 10274.05,
+     "t_entry": "2026-12-11 09:35:00",
+     "exit": 10247.95,
+     "t_exit": "2026-12-11 10:25:00",
+     "reason": "exit rule",
+     "pnl": -774.16,
+     "pnl_pct": -0.254
+    },
+    {
+     "sym": "M&M",
+     "side": "long",
+     "qty": 72,
+     "entry": 3435.69,
+     "t_entry": "2026-12-11 09:35:00",
+     "exit": 3431.91,
+     "t_exit": "2026-12-11 10:25:00",
+     "reason": "exit rule",
+     "pnl": -420.25,
+     "pnl_pct": -0.11
+    },
+    {
+     "sym": "TMPV",
+     "side": "long",
+     "qty": 951,
+     "entry": 262.65,
+     "t_entry": "2026-12-11 09:55:00",
+     "exit": 266.33,
+     "t_exit": "2026-12-11 11:06:26",
+     "reason": "target",
+     "pnl": 3348.76,
+     "pnl_pct": 1.401
+    },
+    {
+     "sym": "NTPC",
+     "side": "long",
+     "qty": 780,
+     "entry": 320.31,
+     "t_entry": "2026-12-11 10:25:00",
+     "exit": 319.59,
+     "t_exit": "2026-12-11 11:15:00",
+     "reason": "exit rule",
+     "pnl": -714.4,
+     "pnl_pct": -0.226
+    }
+   ],
+   "realized": -2798.2131376128864,
+   "entries": {
+    "BAJAJ-AUTO": 1,
+    "M&M": 1,
+    "SBILIFE": 1,
+    "APOLLOHOSP": 1,
+    "TMPV": 1,
+    "MARUTI": 1,
+    "KOTAKBANK": 1,
+    "NTPC": 1,
+    "POWERGRID": 1,
+    "BSE": 1,
+    "BEL": 1
+   },
+   "last_bar": "2026-12-11 11:35:00",
+   "squared_off": false
+  },
+  "app_aintorbshort1": {
+   "positions": {
+    "SHRIRAMFIN": {
+     "sym": "SHRIRAMFIN",
+     "qty": -280,
+     "entry": 892.07,
+     "t_entry": "2026-12-11 09:40:00",
+     "stop": 898.32,
+     "target": 879.58,
+     "best": 892.07155,
+     "hi_seen": 907.95,
+     "lo_seen": 886.35
+    },
+    "TRENT": {
+     "sym": "TRENT",
+     "qty": -77,
+     "entry": 3217.16,
+     "t_entry": "2026-12-11 10:25:00",
+     "stop": 3239.68,
+     "target": 3172.12,
+     "best": 3217.15644,
+     "hi_seen": 3245.7,
+     "lo_seen": 3206.1
+    },
+    "ADANIPORTS": {
+     "sym": "ADANIPORTS",
+     "qty": -134,
+     "entry": 1865.53,
+     "t_entry": "2026-12-11 10:50:00",
+     "stop": 1878.59,
+     "target": 1839.41,
+     "best": 1865.52682,
+     "hi_seen": 1885.9,
+     "lo_seen": 1862.1
+    }
+   },
+   "trades": [
+    {
+     "sym": "SUNPHARMA",
+     "side": "short",
+     "qty": 130,
+     "entry": 1914.32,
+     "t_entry": "2026-12-11 10:50:00",
+     "exit": 1920.58,
+     "t_exit": "2026-12-11 11:25:00",
+     "reason": "exit rule",
+     "pnl": -963.89,
+     "pnl_pct": -0.327
+    }
+   ],
+   "realized": -1188.130845028003,
+   "entries": {
+    "SHRIRAMFIN": 1,
+    "TRENT": 1,
+    "ADANIPORTS": 1,
+    "SUNPHARMA": 1
+   },
+   "last_bar": "2026-12-11 11:35:00",
+   "squared_off": false
+  },
+  "app_amv26tvmw80lkt": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-11 09:20:00",
+   "squared_off": true
+  },
+  "app_amv6bzrax3dpdn": {
+   "positions": {},
+   "trades": [
+    {
+     "sym": "DELTACORP",
+     "side": "long",
+     "qty": 3101,
+     "entry": 80.62,
+     "t_entry": "2026-12-11 10:00:00",
+     "exit": 79.86,
+     "t_exit": "2026-12-11 10:15:00",
+     "reason": "exit rule",
+     "pnl": -2493.58,
+     "pnl_pct": -0.938
+    },
+    {
+     "sym": "ETERNAL",
+     "side": "long",
+     "qty": 617,
+     "entry": 404.73,
+     "t_entry": "2026-12-11 09:55:00",
+     "exit": 402.17,
+     "t_exit": "2026-12-11 10:20:00",
+     "reason": "exit rule",
+     "pnl": -1729.15,
+     "pnl_pct": -0.633
+    }
+   ],
+   "realized": -4222.731182811214,
+   "entries": {
+    "ETERNAL": 1,
+    "DELTACORP": 1
+   },
+   "last_bar": "2026-12-11 11:35:00",
+   "squared_off": false
+  },
+  "app_amv6c0fvlb31vd": {
+   "positions": {},
+   "trades": [
+    {
+     "sym": "SAGILITY",
+     "side": "long",
+     "qty": 5589,
+     "entry": 44.73,
+     "t_entry": "2026-12-11 09:35:00",
+     "exit": 44.5,
+     "t_exit": "2026-12-11 10:05:00",
+     "reason": "exit rule",
+     "pnl": -1428.95,
+     "pnl_pct": -0.512
+    }
+   ],
+   "realized": -1428.9452894213885,
+   "entries": {
+    "SAGILITY": 1
+   },
+   "last_bar": "2026-12-11 11:35:00",
+   "squared_off": false
+  }
+ }
+}
