@@ -1,35 +1,35 @@
 {
- "asof": "2026-12-10",
- "first": "2026-06-04",
+ "asof": "2026-12-11",
+ "first": "2026-06-05",
  "sessions": 131,
- "nse": 3277,
+ "nse": 3281,
  "bse_only": 2406,
- "rows": 633241,
- "bytes": 11776508,
+ "rows": 633483,
+ "bytes": 11780303,
  "download": {
   "NSE": {
    "new_files": 1,
-   "checked": 4
+   "checked": 3
   },
   "BSE": {
    "new_files": 1,
-   "checked": 4
+   "checked": 3
   }
  },
  "corporate_actions": {
   "files": 131,
   "new": 1,
   "not_available": {},
-  "records": 4032,
-  "dividends": 1293,
+  "records": 4019,
+  "dividends": 1305,
   "ratio_applied": 29,
-  "outside_data": 220,
+  "outside_data": 206,
   "ratio_rejected": 16,
   "inferred_splits": 13,
   "demergers": 4,
   "rights": 15
  },
- "symbol_change_rows_moved": 1477,
+ "symbol_change_rows_moved": 1462,
  "big_moves_left": [
   [
    "ABCAP",
