@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-15",
+ "agents": [
+  {
+   "id": "app_aintematrend1",
+   "name": "EMA 9/21 trend above VWAP (3-min)",
+   "trades": 7,
+   "wins": 4,
+   "open": 0,
+   "pnl": 2814.39,
+   "return_pct": 0.281,
+   "trade_list": [
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 31,
+     "entry": 10616.12,
+     "t_entry": "2026-12-15 10:21:00",
+     "exit": 10613.88,
+     "t_exit": "2026-12-15 10:30:00",
+     "reason": "exit rule",
+     "pnl": -266.98,
+     "pnl_pct": -0.021
+    },
+    {
+     "sym": "WIPRO",
+     "side": "long",
+     "qty": 1685,
+     "entry": 195.78,
+     "t_entry": "2026-12-15 10:42:00",
+     "exit": 196.44,
+     "t_exit": "2026-12-15 13:27:00",
+     "reason": "exit rule",
+     "pnl": 915.02,
+     "pnl_pct": 0.337
+    },
+    {
+     "sym": "COALINDIA",
+     "side": "long",
+     "qty": 854,
+     "entry": 386.03,
+     "t_entry": "2026-12-15 10:21:00",
+     "exit": 388.02,
+     "t_exit": "2026-12-15 13:33:00",
+     "reason": "exit rule",
+     "pnl": 1503.18,
+     "pnl_pct": 0.516
+    },
+    {
+     "sym": "HINDALCO",
+     "side": "long",
+     "qty": 358,
+     "entry": 920.13,
+     "t_entry": "2026-12-15 10:21:00",
+     "exit": 925.61,
+     "t_exit": "2026-12-15 14:21:00",
+     "reason": "exit rule",
+     "pnl": 1765.34,
+     "pnl_pct": 0.596
+    },
+    {
+     "sym": "TATASTEEL",
+     "side": "long",
+     "qty": 2046,
+     "entry": 161.25,
+     "t_entry": "2026-12-15 14:03:00",
+     "exit": 160.97,
+     "t_exit": "2026-12-15 14:33:00",
+     "reason": "exit rule",
+     "pnl": -775.16,
+     "pnl_pct": -0.175
+    },
+    {
+     "sym": "HCLTECH",
+     "side": "long",
+     "qty": 215,
+     "entry": 1534.41,
+     "t_entry": "2026-12-15 14:21:00",
+     "exit": 1531.89,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": -738.82,
+     "pnl_pct": -0.164
+    },
+    {
+     "sym": "BEL",
+     "side": "long",
+     "qty": 777,
+     "entry": 424.48,
+     "t_entry": "2026-12-15 14:24:00",
+     "exit": 425.26,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": 411.82,
+     "pnl_pct": 0.185
+    }
+   ]
+  },
+  {
+   "id": "app_aintorblong01",
+   "name": "Opening-range breakout long (5-min)",
+   "trades": 7,
+   "wins": 3,
+   "open": 0,
+   "pnl": 2431.69,
+   "return_pct": 0.243,
+   "trade_list": [
+    {
+     "sym": "APOLLOHOSP",
+     "side": "long",
+     "qty": 26,
+     "entry": 9611.92,
+     "t_entry": "2026-12-15 10:25:00",
+     "exit": 9542.73,
+     "t_exit": "2026-12-15 11:06:26",
+     "reason": "stop",
+     "pnl": -1948.32,
+     "pnl_pct": -0.72
+    },
+    {
+     "sym": "EICHERMOT",
+     "side": "long",
+     "qty": 29,
+     "entry": 8383.18,
+     "t_entry": "2026-12-15 10:50:00",
+     "exit": 8500.54,
+     "t_exit": "2026-12-15 11:53:26",
+     "reason": "target",
+     "pnl": 3256.55,
+     "pnl_pct": 1.4
+    },
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 23,
+     "entry": 10711.14,
+     "t_entry": "2026-12-15 11:00:00",
+     "exit": 10861.1,
+     "t_exit": "2026-12-15 13:11:26",
+     "reason": "target",
+     "pnl": 3300.23,
+     "pnl_pct": 1.4
+    },
+    {
+     "sym": "GRASIM",
+     "side": "long",
+     "qty": 79,
+     "entry": 3164.43,
+     "t_entry": "2026-12-15 11:30:00",
+     "exit": 3156.57,
+     "t_exit": "2026-12-15 14:20:00",
+     "reason": "exit rule",
+     "pnl": -770.86,
+     "pnl_pct": -0.248
+    },
+    {
+     "sym": "TCS",
+     "side": "long",
+     "qty": 93,
+     "entry": 2664.53,
+     "t_entry": "2026-12-15 11:25:00",
+     "exit": 2645.35,
+     "t_exit": "2026-12-15 14:44:26",
+     "reason": "stop",
+     "pnl": -1931.81,
+     "pnl_pct": -0.72
+    },
+    {
+     "sym": "HINDALCO",
+     "side": "long",
+     "qty": 270,
+     "entry": 923.58,
+     "t_entry": "2026-12-15 11:55:00",
+     "exit": 927.86,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": 1006.82,
+     "pnl_pct": 0.464
+    },
+    {
+     "sym": "SBILIFE",
+     "side": "long",
+     "qty": 137,
+     "entry": 1814.36,
+     "t_entry": "2026-12-15 13:15:00",
+     "exit": 1811.94,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": -480.92,
+     "pnl_pct": -0.134
+    }
+   ]
+  },
+  {
+   "id": "app_aintorbshort1",
+   "name": "Opening-range breakdown short (5-min)",
+   "trades": 12,
+   "wins": 4,
+   "open": 0,
+   "pnl": -5171.06,
+   "return_pct": -0.517,
+   "trade_list": [
+    {
+     "sym": "COALINDIA",
+     "side": "short",
+     "qty": 649,
+     "entry": 385.12,
+     "t_entry": "2026-12-15 09:40:00",
+     "exit": 386.58,
+     "t_exit": "2026-12-15 10:05:00",
+     "reason": "exit rule",
+     "pnl": -1096.04,
+     "pnl_pct": -0.378
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "short",
+     "qty": 229,
+     "entry": 1091.38,
+     "t_entry": "2026-12-15 09:40:00",
+     "exit": 1093.02,
+     "t_exit": "2026-12-15 10:40:00",
+     "reason": "exit rule",
+     "pnl": -525.3,
+     "pnl_pct": -0.15
+    },
+    {
+     "sym": "HCLTECH",
+     "side": "short",
+     "qty": 165,
+     "entry": 1511.5,
+     "t_entry": "2026-12-15 09:45:00",
+     "exit": 1522.1,
+     "t_exit": "2026-12-15 10:50:00",
+     "reason": "exit rule",
+     "pnl": -1899.88,
+     "pnl_pct": -0.702
+    },
+    {
+     "sym": "POWERGRID",
+     "side": "short",
+     "qty": 945,
+     "entry": 264.4,
+     "t_entry": "2026-12-15 10:05:00",
+     "exit": 264.85,
+     "t_exit": "2026-12-15 10:50:00",
+     "reason": "exit rule",
+     "pnl": -578.09,
+     "pnl_pct": -0.171
+    },
+    {
+     "sym": "TATASTEEL",
+     "side": "short",
+     "qty": 1562,
+     "entry": 160.02,
+     "t_entry": "2026-12-15 10:40:00",
+     "exit": 160.55,
+     "t_exit": "2026-12-15 11:00:00",
+     "reason": "exit rule",
+     "pnl": -981.37,
+     "pnl_pct": -0.333
+    },
+    {
+     "sym": "BAJAJFINSV",
+     "side": "short",
+     "qty": 132,
+     "entry": 1893.52,
+     "t_entry": "2026-12-15 09:45:00",
+     "exit": 1889.18,
+     "t_exit": "2026-12-15 13:20:00",
+     "reason": "exit rule",
+     "pnl": 423.38,
+     "pnl_pct": 0.229
+    },
+    {
+     "sym": "TATACONSUM",
+     "side": "short",
+     "qty": 218,
+     "entry": 1144.07,
+     "t_entry": "2026-12-15 10:55:00",
+     "exit": 1152.13,
+     "t_exit": "2026-12-15 13:20:00",
+     "reason": "exit rule",
+     "pnl": -1907.33,
+     "pnl_pct": -0.705
+    },
+    {
+     "sym": "RELIANCE",
+     "side": "short",
+     "qty": 196,
+     "entry": 1275.34,
+     "t_entry": "2026-12-15 11:00:00",
+     "exit": 1280.56,
+     "t_exit": "2026-12-15 13:20:00",
+     "reason": "exit rule",
+     "pnl": -1172.63,
+     "pnl_pct": -0.409
+    },
+    {
+     "sym": "HINDUNILVR",
+     "side": "short",
+     "qty": 114,
+     "entry": 2181.56,
+     "t_entry": "2026-12-15 13:20:00",
+     "exit": 2185.44,
+     "t_exit": "2026-12-15 13:35:00",
+     "reason": "exit rule",
+     "pnl": -591.33,
+     "pnl_pct": -0.178
+    },
+    {
+     "sym": "ADANIPORTS",
+     "side": "short",
+     "qty": 134,
+     "entry": 1852.33,
+     "t_entry": "2026-12-15 10:50:00",
+     "exit": 1838.87,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": 1655.56,
+     "pnl_pct": 0.727
+    },
+    {
+     "sym": "KOTAKBANK",
+     "side": "short",
+     "qty": 485,
+     "entry": 515.2,
+     "t_entry": "2026-12-15 13:20:00",
+     "exit": 514.85,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": 18.45,
+     "pnl_pct": 0.067
+    },
+    {
+     "sym": "BAJFINANCE",
+     "side": "short",
+     "qty": 228,
+     "entry": 1096.18,
+     "t_entry": "2026-12-15 13:25:00",
+     "exit": 1089.02,
+     "t_exit": "2026-12-15 15:17:00",
+     "reason": "square-off",
+     "pnl": 1483.52,
+     "pnl_pct": 0.653
+    }
+   ]
+  },
+  {
+   "id": "app_amv26tvmw80lkt",
+   "name": "First-Bar Strength Long, 1-min, exit 9:20 (Nifty 50)",
+   "trades": 5,
+   "wins": 4,
+   "open": 0,
+   "pnl": -3896.53,
+   "return_pct": -0.156,
+   "trade_list": [
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 340,
+     "entry": 1470.39,
+     "t_entry": "2026-12-15 09:16:00",
+     "exit": 1473.21,
+     "t_exit": "2026-12-15 09:20:26",
+     "reason": "square-off",
+     "pnl": 656.96,
+     "pnl_pct": 0.191
+    },
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 47,
+     "entry": 10626.12,
+     "t_entry": "2026-12-15 09:16:00",
+     "exit": 10647.87,
+     "t_exit": "2026-12-15 09:20:26",
+     "reason": "square-off",
+     "pnl": 722.29,
+     "pnl_pct": 0.205
+    },
+    {
+     "sym": "BHARTIARTL",
+     "side": "long",
+     "qty": 245,
+     "entry": 2037.91,
+     "t_entry": "2026-12-15 09:16:00",
+     "exit": 2040.79,
+     "t_exit": "2026-12-15 09:20:26",
+     "reason": "square-off",
+     "pnl": 406.25,
+     "pnl_pct": 0.141
+    },
+    {
+     "sym": "BSE",
+     "side": "long",
+     "qty": 120,
+     "entry": 4154.13,
+     "t_entry": "2026-12-15 09:16:00",
+     "exit": 4106.18,
+     "t_exit": "2026-12-15 09:20:26",
+     "reason": "square-off",
+     "pnl": -6051.54,
+     "pnl_pct": -1.154
+    },
+    {
+     "sym": "EICHERMOT",
+     "side": "long",
+     "qty": 60,
+     "entry": 8331.67,
+     "t_entry": "2026-12-15 09:16:00",
+     "exit": 8342.83,
+     "t_exit": "2026-12-15 09:20:26",
+     "reason": "square-off",
+     "pnl": 369.52,
+     "pnl_pct": 0.134
+    }
+   ]
+  },
+  {
+   "id": "app_amv6bzrax3dpdn",
+   "name": "Intraday Breakout Buyer (5-min)",
+   "trades": 0,
+   "wins": 0,
+   "open": 0,
+   "pnl": 0.0,
+   "return_pct": 0.0,
+   "trade_list": []
+  },
+  {
+   "id": "app_amv6c0fvlb31vd",
+   "name": "Intraday Breakout Buyer (5-min)",
+   "trades": 3,
+   "wins": 1,
+   "open": 0,
+   "pnl": -2432.26,
+   "return_pct": -0.097,
+   "trade_list": [
+    {
+     "sym": "SAGILITY",
+     "side": "long",
+     "qty": 5558,
+     "entry": 44.98,
+     "t_entry": "2026-12-15 09:35:00",
+     "exit": 44.65,
+     "t_exit": "2026-12-15 09:50:00",
+     "reason": "exit rule",
+     "pnl": -1977.65,
+     "pnl_pct": -0.731
+    },
+    {
+     "sym": "AEGISLOG",
+     "side": "long",
+     "qty": 179,
+     "entry": 1389.28,
+     "t_entry": "2026-12-15 11:20:00",
+     "exit": 1378.82,
+     "t_exit": "2026-12-15 13:30:00",
+     "reason": "exit rule",
+     "pnl": -2020.24,
+     "pnl_pct": -0.753
+    },
+    {
+     "sym": "LAURUSLABS",
+     "side": "long",
+     "qty": 89,
+     "entry": 2798.56,
+     "t_entry": "2026-12-15 13:25:00",
+     "exit": 2817.84,
+     "t_exit": "2026-12-15 14:00:00",
+     "reason": "exit rule",
+     "pnl": 1565.63,
+     "pnl_pct": 0.689
+    }
+   ]
+  }
+ ]
+}
