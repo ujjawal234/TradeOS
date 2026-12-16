@@ -311,13 +311,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2023-12-18",
-  "last_period": "2026-12-14",
-  "last_known": "2026-12-15",
-  "last": 3.85,
-  "prev": 3.8,
-  "chg_3m": 1.15,
-  "chg_12m": 0.95,
-  "n": 784
+  "last_period": "2026-12-15",
+  "last_known": "2026-12-16",
+  "last": 3.91,
+  "prev": 3.85,
+  "chg_3m": 1.23,
+  "chg_12m": 1.01,
+  "n": 785
  },
  "US_IG_SPREAD": {
   "name": "US investment-grade credit spread",
@@ -327,13 +327,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2023-12-18",
-  "last_period": "2026-12-14",
-  "last_known": "2026-12-15",
-  "last": 1.01,
-  "prev": 0.99,
-  "chg_3m": 0.23,
-  "chg_12m": 0.21,
-  "n": 783
+  "last_period": "2026-12-15",
+  "last_known": "2026-12-16",
+  "last": 1.03,
+  "prev": 1.01,
+  "chg_3m": 0.26,
+  "chg_12m": 0.23,
+  "n": 784
  },
  "USD_BROAD": {
   "name": "US dollar, broad trade-weighted index",
@@ -359,13 +359,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-04",
-  "last_period": "2026-12-08",
-  "last_known": "2026-12-09",
-  "last": 101.36,
-  "prev": 95.19,
-  "chg_3m": -16.7,
-  "chg_12m": 39.25,
-  "n": 5490
+  "last_period": "2026-12-15",
+  "last_known": "2026-12-16",
+  "last": 83.33,
+  "prev": 84.28,
+  "chg_3m": -36.33,
+  "chg_12m": 21.98,
+  "n": 5495
  },
  "US_FIN_STRESS": {
   "name": "St. Louis Fed financial stress index (0 = normal)",
@@ -375,13 +375,13 @@
   "group": "global",
   "lag_days": 3,
   "first": "2005-01-07",
-  "last_period": "2026-12-04",
-  "last_known": "2026-12-07",
-  "last": -0.452,
-  "prev": -0.142,
-  "chg_3m": 0.338,
-  "chg_12m": -0.031,
-  "n": 1144
+  "last_period": "2026-12-11",
+  "last_known": "2026-12-14",
+  "last": -0.224,
+  "prev": -0.452,
+  "chg_3m": 0.624,
+  "chg_12m": 0.129,
+  "n": 1145
  },
  "US_CPI_YOY": {
   "name": "US CPI inflation (y/y)",
@@ -455,13 +455,13 @@
   "group": "global",
   "lag_days": 17,
   "first": "2005-01-01",
-  "last_period": "2026-10-01",
-  "last_known": "2026-11-17",
-  "last": 1.659,
-  "prev": 1.673,
-  "chg_3m": 0.739,
-  "chg_12m": 0.413,
-  "n": 262
+  "last_period": "2026-11-01",
+  "last_known": "2026-12-17",
+  "last": 1.841,
+  "prev": 1.831,
+  "chg_3m": 0.528,
+  "chg_12m": 0.735,
+  "n": 263
  },
  "US_RETAIL_YOY": {
   "name": "US retail sales (y/y)",
@@ -471,13 +471,13 @@
   "group": "global",
   "lag_days": 16,
   "first": "2005-01-01",
-  "last_period": "2026-10-01",
-  "last_known": "2026-11-16",
-  "last": 6.823,
-  "prev": 6.569,
-  "chg_3m": 2.293,
-  "chg_12m": 4.093,
-  "n": 262
+  "last_period": "2026-11-01",
+  "last_known": "2026-12-16",
+  "last": 6.248,
+  "prev": 6.894,
+  "chg_3m": 0.524,
+  "chg_12m": 3.478,
+  "n": 263
  },
  "US_SENTIMENT": {
   "name": "US consumer sentiment (Michigan)",
@@ -535,13 +535,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-01",
-  "last_period": "2026-12-15",
-  "last_known": "2026-12-16",
+  "last_period": "2026-12-16",
+  "last_known": "2026-12-17",
   "last": 2.5,
   "prev": 2.5,
   "chg_3m": 0.0,
   "chg_12m": 0.5,
-  "n": 8019
+  "n": 8020
  },
  "JP_10Y": {
   "name": "Japan 10-year yield (monthly)",
