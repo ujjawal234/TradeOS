@@ -2,9 +2,9 @@
  "asof": "2026-12-16",
  "sessions": 20,
  "symbols": 2670,
- "requested": 5699,
- "fetched": 1931,
+ "requested": 5697,
+ "fetched": 1957,
  "left_out_for_size": 0,
  "files": 240,
- "app_bytes": 59068771
+ "app_bytes": 61365838
 }
