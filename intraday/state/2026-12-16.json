@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-16",
+ "done": false,
+ "agents": {
+  "app_aintematrend1": {
+   "positions": {
+    "EICHERMOT": {
+     "sym": "EICHERMOT",
+     "qty": 39,
+     "entry": 8459.69,
+     "t_entry": "2026-12-16 10:21:00",
+     "stop": 8430.11,
+     "target": null,
+     "best": 8481.0,
+     "hi_seen": 8525.0,
+     "lo_seen": 8361.5
+    }
+   },
+   "trades": [
+    {
+     "sym": "BHARTIARTL",
+     "side": "long",
+     "qty": 163,
+     "entry": 2012.9,
+     "t_entry": "2026-12-16 10:24:00",
+     "exit": 2005.4,
+     "t_exit": "2026-12-16 10:30:00",
+     "reason": "exit rule",
+     "pnl": -1419.18,
+     "pnl_pct": -0.373
+    }
+   ],
+   "realized": -1518.1624072460045,
+   "entries": {
+    "EICHERMOT": 1,
+    "BHARTIARTL": 1
+   },
+   "last_bar": "2026-12-16 10:42:00",
+   "squared_off": false
+  },
+  "app_aintorblong01": {
+   "positions": {
+    "NESTLEIND": {
+     "sym": "NESTLEIND",
+     "qty": 192,
+     "entry": 1296.16,
+     "t_entry": "2026-12-16 09:40:00",
+     "stop": 1287.09,
+     "target": 1314.31,
+     "best": 1296.15918,
+     "hi_seen": 1306.0,
+     "lo_seen": 1280.0
+    },
+    "TATASTEEL": {
+     "sym": "TATASTEEL",
+     "qty": 1539,
+     "entry": 162.41,
+     "t_entry": "2026-12-16 09:55:00",
+     "stop": 161.28,
+     "target": 164.69,
+     "best": 162.412476,
+     "hi_seen": 163.3,
+     "lo_seen": 159.75
+    },
+    "MAXHEALTH": {
+     "sym": "MAXHEALTH",
+     "qty": 224,
+     "entry": 1115.92,
+     "t_entry": "2026-12-16 10:10:00",
+     "stop": 1108.11,
+     "target": 1131.55,
+     "best": 1115.92314,
+     "hi_seen": 1129.5,
+     "lo_seen": 1091.1
+    },
+    "BAJAJFINSV": {
+     "sym": "BAJAJFINSV",
+     "qty": 132,
+     "entry": 1890.08,
+     "t_entry": "2026-12-16 10:20:00",
+     "stop": 1876.85,
+     "target": 1916.54,
+     "best": 1890.07794,
+     "hi_seen": 1893.3,
+     "lo_seen": 1873.6
+    }
+   },
+   "trades": [],
+   "realized": -299.4817303692,
+   "entries": {
+    "NESTLEIND": 1,
+    "TATASTEEL": 1,
+    "MAXHEALTH": 1,
+    "BAJAJFINSV": 1
+   },
+   "last_bar": "2026-12-16 10:40:00",
+   "squared_off": false
+  },
+  "app_aintorbshort1": {
+   "positions": {
+    "RELIANCE": {
+     "sym": "RELIANCE",
+     "qty": -198,
+     "entry": 1261.55,
+     "t_entry": "2026-12-16 09:45:00",
+     "stop": 1270.38,
+     "target": 1243.89,
+     "best": 1261.54764,
+     "hi_seen": 1273.5,
+     "lo_seen": 1254.9
+    },
+    "ADANIENT": {
+     "sym": "ADANIENT",
+     "qty": -102,
+     "entry": 2428.01,
+     "t_entry": "2026-12-16 10:30:00",
+     "stop": 2445.01,
+     "target": 2394.02,
+     "best": 2428.0143000000003,
+     "hi_seen": 2473.5,
+     "lo_seen": 2423.2
+    },
+    "INFY": {
+     "sym": "INFY",
+     "qty": -220,
+     "entry": 1131.57,
+     "t_entry": "2026-12-16 10:45:00",
+     "stop": 1139.49,
+     "target": 1115.73,
+     "best": 1131.57364,
+     "hi_seen": 1155.5,
+     "lo_seen": 1126.0
+    },
+    "HCLTECH": {
+     "sym": "HCLTECH",
+     "qty": -169,
+     "entry": 1476.6,
+     "t_entry": "2026-12-16 10:45:00",
+     "stop": 1486.94,
+     "target": 1455.93,
+     "best": 1476.60462,
+     "hi_seen": 1514.0,
+     "lo_seen": 1472.8
+    }
+   },
+   "trades": [
+    {
+     "sym": "KOTAKBANK",
+     "side": "short",
+     "qty": 486,
+     "entry": 513.75,
+     "t_entry": "2026-12-16 09:45:00",
+     "exit": 517.44,
+     "t_exit": "2026-12-16 09:55:26",
+     "reason": "stop",
+     "pnl": -1945.37,
+     "pnl_pct": -0.719
+    },
+    {
+     "sym": "INDIGO",
+     "side": "short",
+     "qty": 43,
+     "entry": 5748.85,
+     "t_entry": "2026-12-16 09:50:00",
+     "exit": 5777.66,
+     "t_exit": "2026-12-16 10:20:00",
+     "reason": "exit rule",
+     "pnl": -1387.32,
+     "pnl_pct": -0.501
+    },
+    {
+     "sym": "SBIN",
+     "side": "short",
+     "qty": 228,
+     "entry": 1095.88,
+     "t_entry": "2026-12-16 09:55:00",
+     "exit": 1103.77,
+     "t_exit": "2026-12-16 10:27:27",
+     "reason": "stop",
+     "pnl": -1949.54,
+     "pnl_pct": -0.72
+    },
+    {
+     "sym": "TRENT",
+     "side": "short",
+     "qty": 79,
+     "entry": 3128.67,
+     "t_entry": "2026-12-16 09:45:00",
+     "exit": 3135.03,
+     "t_exit": "2026-12-16 10:35:00",
+     "reason": "exit rule",
+     "pnl": -650.64,
+     "pnl_pct": -0.203
+    },
+    {
+     "sym": "ICICIBANK",
+     "side": "short",
+     "qty": 151,
+     "entry": 1646.07,
+     "t_entry": "2026-12-16 10:30:00",
+     "exit": 1649.53,
+     "t_exit": "2026-12-16 10:45:00",
+     "reason": "exit rule",
+     "pnl": -671.73,
+     "pnl_pct": -0.21
+    }
+   ],
+   "realized": -6903.381573466347,
+   "entries": {
+    "KOTAKBANK": 1,
+    "RELIANCE": 1,
+    "TRENT": 1,
+    "INDIGO": 1,
+    "SBIN": 1,
+    "ICICIBANK": 1,
+    "ADANIENT": 1,
+    "INFY": 1,
+    "HCLTECH": 1
+   },
+   "last_bar": "2026-12-16 10:40:00",
+   "squared_off": false
+  },
+  "app_amv26tvmw80lkt": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-16 09:19:00",
+   "squared_off": true
+  },
+  "app_amv6bzrax3dpdn": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-16 10:40:00",
+   "squared_off": false
+  },
+  "app_amv6c0fvlb31vd": {
+   "positions": {},
+   "trades": [],
+   "realized": 0.0,
+   "entries": {},
+   "last_bar": "2026-12-16 10:40:00",
+   "squared_off": false
+  }
+ }
+}
