@@ -1,21 +1,9 @@
 {
  "date": "2026-12-16",
- "done": false,
+ "done": true,
  "agents": {
   "app_aintematrend1": {
-   "positions": {
-    "EICHERMOT": {
-     "sym": "EICHERMOT",
-     "qty": 39,
-     "entry": 8459.69,
-     "t_entry": "2026-12-16 10:21:00",
-     "stop": 8430.11,
-     "target": null,
-     "best": 8481.0,
-     "hi_seen": 8525.0,
-     "lo_seen": 8361.5
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "BHARTIARTL",
@@ -28,121 +16,375 @@
      "reason": "exit rule",
      "pnl": -1419.18,
      "pnl_pct": -0.373
+    },
+    {
+     "sym": "EICHERMOT",
+     "side": "long",
+     "qty": 39,
+     "entry": 8459.69,
+     "t_entry": "2026-12-16 10:21:00",
+     "exit": 8437.81,
+     "t_exit": "2026-12-16 10:48:00",
+     "reason": "exit rule",
+     "pnl": -1050.94,
+     "pnl_pct": -0.259
+    },
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 227,
+     "entry": 1452.99,
+     "t_entry": "2026-12-16 10:48:00",
+     "exit": 1451.01,
+     "t_exit": "2026-12-16 10:57:00",
+     "reason": "exit rule",
+     "pnl": -647.28,
+     "pnl_pct": -0.136
+    },
+    {
+     "sym": "AXISBANK",
+     "side": "long",
+     "qty": 227,
+     "entry": 1451.29,
+     "t_entry": "2026-12-16 11:03:00",
+     "exit": 1450.01,
+     "t_exit": "2026-12-16 11:15:00",
+     "reason": "exit rule",
+     "pnl": -488.15,
+     "pnl_pct": -0.088
+    },
+    {
+     "sym": "DRREDDY",
+     "side": "long",
+     "qty": 239,
+     "entry": 1375.27,
+     "t_entry": "2026-12-16 11:21:00",
+     "exit": 1371.23,
+     "t_exit": "2026-12-16 11:33:00",
+     "reason": "exit rule",
+     "pnl": -1163.51,
+     "pnl_pct": -0.294
+    },
+    {
+     "sym": "ETERNAL",
+     "side": "long",
+     "qty": 801,
+     "entry": 411.68,
+     "t_entry": "2026-12-16 11:45:00",
+     "exit": 410.57,
+     "t_exit": "2026-12-16 11:51:00",
+     "reason": "exit rule",
+     "pnl": -1088.4,
+     "pnl_pct": -0.27
+    },
+    {
+     "sym": "BEL",
+     "side": "long",
+     "qty": 771,
+     "entry": 427.64,
+     "t_entry": "2026-12-16 11:33:00",
+     "exit": 426.46,
+     "t_exit": "2026-12-16 12:06:00",
+     "reason": "exit rule",
+     "pnl": -1103.72,
+     "pnl_pct": -0.275
+    },
+    {
+     "sym": "TECHM",
+     "side": "long",
+     "qty": 348,
+     "entry": 946.79,
+     "t_entry": "2026-12-16 11:54:00",
+     "exit": 942.81,
+     "t_exit": "2026-12-16 12:21:00",
+     "reason": "exit rule",
+     "pnl": -1581.83,
+     "pnl_pct": -0.42
+    },
+    {
+     "sym": "BHARTIARTL",
+     "side": "long",
+     "qty": 163,
+     "entry": 2014.8,
+     "t_entry": "2026-12-16 11:09:00",
+     "exit": 2013.5,
+     "t_exit": "2026-12-16 12:30:00",
+     "reason": "exit rule",
+     "pnl": -409.34,
+     "pnl_pct": -0.065
+    },
+    {
+     "sym": "HINDUNILVR",
+     "side": "long",
+     "qty": 151,
+     "entry": 2180.74,
+     "t_entry": "2026-12-16 12:09:00",
+     "exit": 2176.86,
+     "t_exit": "2026-12-16 12:33:00",
+     "reason": "exit rule",
+     "pnl": -782.59,
+     "pnl_pct": -0.178
+    },
+    {
+     "sym": "POWERGRID",
+     "side": "long",
+     "qty": 1243,
+     "entry": 265.35,
+     "t_entry": "2026-12-16 12:45:00",
+     "exit": 264.5,
+     "t_exit": "2026-12-16 13:36:00",
+     "reason": "exit rule",
+     "pnl": -1257.75,
+     "pnl_pct": -0.321
+    },
+    {
+     "sym": "COALINDIA",
+     "side": "long",
+     "qty": 853,
+     "entry": 386.68,
+     "t_entry": "2026-12-16 13:09:00",
+     "exit": 386.62,
+     "t_exit": "2026-12-16 14:00:00",
+     "reason": "exit rule",
+     "pnl": -246.8,
+     "pnl_pct": -0.015
+    },
+    {
+     "sym": "TRENT",
+     "side": "long",
+     "qty": 105,
+     "entry": 3139.53,
+     "t_entry": "2026-12-16 13:45:00",
+     "exit": 3130.67,
+     "t_exit": "2026-12-16 14:15:00",
+     "reason": "exit rule",
+     "pnl": -1127.42,
+     "pnl_pct": -0.282
+    },
+    {
+     "sym": "HDFCLIFE",
+     "side": "long",
+     "qty": 541,
+     "entry": 609.02,
+     "t_entry": "2026-12-16 13:00:00",
+     "exit": 610.35,
+     "t_exit": "2026-12-16 14:17:27",
+     "reason": "stop",
+     "pnl": 520.49,
+     "pnl_pct": 0.218
+    },
+    {
+     "sym": "TRENT",
+     "side": "long",
+     "qty": 105,
+     "entry": 3138.93,
+     "t_entry": "2026-12-16 14:30:00",
+     "exit": 3135.37,
+     "t_exit": "2026-12-16 14:42:00",
+     "reason": "exit rule",
+     "pnl": -571.15,
+     "pnl_pct": -0.113
+    },
+    {
+     "sym": "ADANIPORTS",
+     "side": "long",
+     "qty": 179,
+     "entry": 1836.07,
+     "t_entry": "2026-12-16 14:30:00",
+     "exit": 1832.03,
+     "t_exit": "2026-12-16 14:54:00",
+     "reason": "exit rule",
+     "pnl": -919.51,
+     "pnl_pct": -0.22
+    },
+    {
+     "sym": "SUNPHARMA",
+     "side": "long",
+     "qty": 159,
+     "entry": 2072.11,
+     "t_entry": "2026-12-16 14:06:00",
+     "exit": 2075.88,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": 402.32,
+     "pnl_pct": 0.182
     }
    ],
-   "realized": -1518.1624072460045,
+   "realized": -12934.74766554556,
    "entries": {
     "EICHERMOT": 1,
-    "BHARTIARTL": 1
+    "BHARTIARTL": 2,
+    "AXISBANK": 2,
+    "DRREDDY": 1,
+    "BEL": 1,
+    "ETERNAL": 1,
+    "TECHM": 1,
+    "HINDUNILVR": 1,
+    "POWERGRID": 1,
+    "HDFCLIFE": 1,
+    "COALINDIA": 1,
+    "TRENT": 2,
+    "SUNPHARMA": 1,
+    "ADANIPORTS": 1
    },
-   "last_bar": "2026-12-16 10:42:00",
-   "squared_off": false
+   "last_bar": "2026-12-16 15:12:00",
+   "squared_off": true
   },
   "app_aintorblong01": {
-   "positions": {
-    "NESTLEIND": {
-     "sym": "NESTLEIND",
-     "qty": 192,
-     "entry": 1296.16,
-     "t_entry": "2026-12-16 09:40:00",
-     "stop": 1287.09,
-     "target": 1314.31,
-     "best": 1296.15918,
-     "hi_seen": 1306.0,
-     "lo_seen": 1280.0
-    },
-    "TATASTEEL": {
+   "positions": {},
+   "trades": [
+    {
      "sym": "TATASTEEL",
+     "side": "long",
      "qty": 1539,
      "entry": 162.41,
      "t_entry": "2026-12-16 09:55:00",
-     "stop": 161.28,
-     "target": 164.69,
-     "best": 162.412476,
-     "hi_seen": 163.3,
-     "lo_seen": 159.75
+     "exit": 161.97,
+     "t_exit": "2026-12-16 10:55:00",
+     "reason": "exit rule",
+     "pnl": -830.62,
+     "pnl_pct": -0.272
     },
-    "MAXHEALTH": {
-     "sym": "MAXHEALTH",
-     "qty": 224,
-     "entry": 1115.92,
-     "t_entry": "2026-12-16 10:10:00",
-     "stop": 1108.11,
-     "target": 1131.55,
-     "best": 1115.92314,
-     "hi_seen": 1129.5,
-     "lo_seen": 1091.1
-    },
-    "BAJAJFINSV": {
+    {
      "sym": "BAJAJFINSV",
+     "side": "long",
      "qty": 132,
      "entry": 1890.08,
      "t_entry": "2026-12-16 10:20:00",
-     "stop": 1876.85,
-     "target": 1916.54,
-     "best": 1890.07794,
-     "hi_seen": 1893.3,
-     "lo_seen": 1873.6
+     "exit": 1881.42,
+     "t_exit": "2026-12-16 11:20:00",
+     "reason": "exit rule",
+     "pnl": -1291.99,
+     "pnl_pct": -0.458
+    },
+    {
+     "sym": "NESTLEIND",
+     "side": "long",
+     "qty": 192,
+     "entry": 1296.16,
+     "t_entry": "2026-12-16 09:40:00",
+     "exit": 1314.31,
+     "t_exit": "2026-12-16 11:34:27",
+     "reason": "target",
+     "pnl": 3334.44,
+     "pnl_pct": 1.4
+    },
+    {
+     "sym": "APOLLOHOSP",
+     "side": "long",
+     "qty": 25,
+     "entry": 9619.92,
+     "t_entry": "2026-12-16 11:05:00",
+     "exit": 9553.09,
+     "t_exit": "2026-12-16 11:40:00",
+     "reason": "exit rule",
+     "pnl": -1814.57,
+     "pnl_pct": -0.695
+    },
+    {
+     "sym": "MAXHEALTH",
+     "side": "long",
+     "qty": 224,
+     "entry": 1115.92,
+     "t_entry": "2026-12-16 10:10:00",
+     "exit": 1112.38,
+     "t_exit": "2026-12-16 11:50:00",
+     "reason": "exit rule",
+     "pnl": -943.27,
+     "pnl_pct": -0.317
+    },
+    {
+     "sym": "SUNPHARMA",
+     "side": "long",
+     "qty": 121,
+     "entry": 2061.41,
+     "t_entry": "2026-12-16 11:40:00",
+     "exit": 2058.79,
+     "t_exit": "2026-12-16 12:00:00",
+     "reason": "exit rule",
+     "pnl": -466.81,
+     "pnl_pct": -0.127
+    },
+    {
+     "sym": "NTPC",
+     "side": "long",
+     "qty": 779,
+     "entry": 320.91,
+     "t_entry": "2026-12-16 11:35:00",
+     "exit": 318.94,
+     "t_exit": "2026-12-16 12:20:00",
+     "reason": "exit rule",
+     "pnl": -1687.12,
+     "pnl_pct": -0.615
+    },
+    {
+     "sym": "SBILIFE",
+     "side": "long",
+     "qty": 137,
+     "entry": 1818.46,
+     "t_entry": "2026-12-16 11:20:00",
+     "exit": 1809.44,
+     "t_exit": "2026-12-16 12:35:00",
+     "reason": "exit rule",
+     "pnl": -1385.12,
+     "pnl_pct": -0.496
+    },
+    {
+     "sym": "HINDUNILVR",
+     "side": "long",
+     "qty": 114,
+     "entry": 2192.34,
+     "t_entry": "2026-12-16 13:15:00",
+     "exit": 2179.76,
+     "t_exit": "2026-12-16 13:35:00",
+     "reason": "exit rule",
+     "pnl": -1583.19,
+     "pnl_pct": -0.574
+    },
+    {
+     "sym": "POWERGRID",
+     "side": "long",
+     "qty": 943,
+     "entry": 265.1,
+     "t_entry": "2026-12-16 12:10:00",
+     "exit": 264.05,
+     "t_exit": "2026-12-16 13:45:00",
+     "reason": "exit rule",
+     "pnl": -1142.5,
+     "pnl_pct": -0.397
+    },
+    {
+     "sym": "TATACONSUM",
+     "side": "long",
+     "qty": 216,
+     "entry": 1152.93,
+     "t_entry": "2026-12-16 12:05:00",
+     "exit": 1152.87,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": -162.51,
+     "pnl_pct": -0.005
     }
-   },
-   "trades": [],
-   "realized": -299.4817303692,
+   ],
+   "realized": -7973.267250947349,
    "entries": {
     "NESTLEIND": 1,
     "TATASTEEL": 1,
     "MAXHEALTH": 1,
-    "BAJAJFINSV": 1
+    "BAJAJFINSV": 1,
+    "APOLLOHOSP": 1,
+    "SBILIFE": 1,
+    "NTPC": 1,
+    "SUNPHARMA": 1,
+    "TATACONSUM": 1,
+    "POWERGRID": 1,
+    "HINDUNILVR": 1
    },
-   "last_bar": "2026-12-16 10:40:00",
-   "squared_off": false
+   "last_bar": "2026-12-16 15:10:00",
+   "squared_off": true
   },
   "app_aintorbshort1": {
-   "positions": {
-    "RELIANCE": {
-     "sym": "RELIANCE",
-     "qty": -198,
-     "entry": 1261.55,
-     "t_entry": "2026-12-16 09:45:00",
-     "stop": 1270.38,
-     "target": 1243.89,
-     "best": 1261.54764,
-     "hi_seen": 1273.5,
-     "lo_seen": 1254.9
-    },
-    "ADANIENT": {
-     "sym": "ADANIENT",
-     "qty": -102,
-     "entry": 2428.01,
-     "t_entry": "2026-12-16 10:30:00",
-     "stop": 2445.01,
-     "target": 2394.02,
-     "best": 2428.0143000000003,
-     "hi_seen": 2473.5,
-     "lo_seen": 2423.2
-    },
-    "INFY": {
-     "sym": "INFY",
-     "qty": -220,
-     "entry": 1131.57,
-     "t_entry": "2026-12-16 10:45:00",
-     "stop": 1139.49,
-     "target": 1115.73,
-     "best": 1131.57364,
-     "hi_seen": 1155.5,
-     "lo_seen": 1126.0
-    },
-    "HCLTECH": {
-     "sym": "HCLTECH",
-     "qty": -169,
-     "entry": 1476.6,
-     "t_entry": "2026-12-16 10:45:00",
-     "stop": 1486.94,
-     "target": 1455.93,
-     "best": 1476.60462,
-     "hi_seen": 1514.0,
-     "lo_seen": 1472.8
-    }
-   },
+   "positions": {},
    "trades": [
     {
      "sym": "KOTAKBANK",
@@ -203,9 +445,81 @@
      "reason": "exit rule",
      "pnl": -671.73,
      "pnl_pct": -0.21
+    },
+    {
+     "sym": "RELIANCE",
+     "side": "short",
+     "qty": 198,
+     "entry": 1261.55,
+     "t_entry": "2026-12-16 09:45:00",
+     "exit": 1261.65,
+     "t_exit": "2026-12-16 11:20:00",
+     "reason": "exit rule",
+     "pnl": -170.13,
+     "pnl_pct": -0.008
+    },
+    {
+     "sym": "ADANIENT",
+     "side": "short",
+     "qty": 102,
+     "entry": 2428.01,
+     "t_entry": "2026-12-16 10:30:00",
+     "exit": 2434.99,
+     "t_exit": "2026-12-16 11:30:00",
+     "reason": "exit rule",
+     "pnl": -860.45,
+     "pnl_pct": -0.287
+    },
+    {
+     "sym": "INFY",
+     "side": "short",
+     "qty": 220,
+     "entry": 1131.57,
+     "t_entry": "2026-12-16 10:45:00",
+     "exit": 1123.52,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": 1621.14,
+     "pnl_pct": 0.711
+    },
+    {
+     "sym": "HCLTECH",
+     "side": "short",
+     "qty": 169,
+     "entry": 1476.6,
+     "t_entry": "2026-12-16 10:45:00",
+     "exit": 1467.09,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": 1457.38,
+     "pnl_pct": 0.644
+    },
+    {
+     "sym": "BAJAJ-AUTO",
+     "side": "short",
+     "qty": 23,
+     "entry": 10485.9,
+     "t_entry": "2026-12-16 11:20:00",
+     "exit": 10496.1,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": -379.35,
+     "pnl_pct": -0.097
+    },
+    {
+     "sym": "WIPRO",
+     "side": "short",
+     "qty": 1309,
+     "entry": 190.84,
+     "t_entry": "2026-12-16 11:35:00",
+     "exit": 188.84,
+     "t_exit": "2026-12-16 15:15:26",
+     "reason": "square-off",
+     "pnl": 2471.83,
+     "pnl_pct": 1.049
     }
    ],
-   "realized": -6903.381573466347,
+   "realized": -2464.183079867137,
    "entries": {
     "KOTAKBANK": 1,
     "RELIANCE": 1,
@@ -215,10 +529,12 @@
     "ICICIBANK": 1,
     "ADANIENT": 1,
     "INFY": 1,
-    "HCLTECH": 1
+    "HCLTECH": 1,
+    "BAJAJ-AUTO": 1,
+    "WIPRO": 1
    },
-   "last_bar": "2026-12-16 10:40:00",
-   "squared_off": false
+   "last_bar": "2026-12-16 15:10:00",
+   "squared_off": true
   },
   "app_amv26tvmw80lkt": {
    "positions": {},
@@ -233,16 +549,31 @@
    "trades": [],
    "realized": 0.0,
    "entries": {},
-   "last_bar": "2026-12-16 10:40:00",
-   "squared_off": false
+   "last_bar": "2026-12-16 15:25:00",
+   "squared_off": true
   },
   "app_amv6c0fvlb31vd": {
    "positions": {},
-   "trades": [],
-   "realized": 0.0,
-   "entries": {},
-   "last_bar": "2026-12-16 10:40:00",
-   "squared_off": false
+   "trades": [
+    {
+     "sym": "ANANDRATHI",
+     "side": "long",
+     "qty": 103,
+     "entry": 2413.28,
+     "t_entry": "2026-12-16 11:45:00",
+     "exit": 2405.62,
+     "t_exit": "2026-12-16 14:20:00",
+     "reason": "exit rule",
+     "pnl": -938.01,
+     "pnl_pct": -0.317
+    }
+   ],
+   "realized": -938.0097114060425,
+   "entries": {
+    "ANANDRATHI": 1
+   },
+   "last_bar": "2026-12-16 15:25:00",
+   "squared_off": true
   }
  }
 }
