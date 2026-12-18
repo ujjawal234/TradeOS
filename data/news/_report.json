@@ -5,16 +5,16 @@
  "Mint Markets": 35,
  "Mint Economy": 35,
  "Mint Companies": 35,
- "RBI": "error HTTPError",
+ "RBI": 10,
  "ET Tech": 50,
  "ET IPOs": 50,
  "Inc42": 24,
  "Entrackr": "error HTTPError",
  "CNBC Economy": 30,
  "CNBC World": 30,
- "filings_fetched": 1384,
- "headlines": 8604,
- "filings": 28297,
- "events": 29,
- "asof": "2026-12-18 21:27"
+ "filings_fetched": 1060,
+ "headlines": 8327,
+ "filings": 28324,
+ "events": 25,
+ "asof": "2026-12-19 00:31"
 }
