@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "sessions": 20,
- "symbols": 2670,
- "requested": 5702,
- "fetched": 2203,
+ "symbols": 2671,
+ "requested": 5705,
+ "fetched": 1487,
  "left_out_for_size": 0,
  "files": 240,
- "app_bytes": 61372153
+ "app_bytes": 60759005
 }
