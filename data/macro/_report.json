@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T17:14",
+ "asof": "2026-12-20T17:31",
  "ok": 16,
  "errors": {
   "IN_GDP_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NGDPRNSAXDCINQ: http 403",
@@ -9,19 +9,19 @@
   "IN_EXPORTS_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=XTEXVA01INM667S: http 403",
   "IN_IMPORTS_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=XTIMVA01INM667S: http 403",
   "USDINR_REF": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS: http 403",
+  "US_FEDFUNDS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF: http 403",
   "US_CURVE_10_2": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y: http 403",
-  "US_BREAKEVEN_10Y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE: http 403",
   "US_IG_SPREAD": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM: http 403",
   "USD_BROAD": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS: http 403",
   "BRENT_SPOT": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU: http 403",
   "US_FIN_STRESS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4: http 403",
-  "US_CPI_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL: http 403",
+  "US_CORE_CPI_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL: http 403",
   "US_INDPRO_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO: http 403",
   "US_RETAIL_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS: http 403",
   "US_SENTIMENT": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT: http 403",
   "US_M2_YOY": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL: http 403",
-  "FED_BALANCE": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL: http 403",
   "ECB_RATE": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ECBDFR: http 403",
+  "JP_10Y": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01JPM156N: http 403",
   "COPPER_USD": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM: http 403",
   "US_INIT_CLAIMS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA: http 403"
  }

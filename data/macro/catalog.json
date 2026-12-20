@@ -228,7 +228,8 @@
   "prev": 4.14,
   "chg_3m": 0.26,
   "chg_12m": 0.5,
-  "n": 8021
+  "n": 8021,
+  "stale": true
  },
  "US_2Y": {
   "name": "US 2-year Treasury yield",
@@ -303,14 +304,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-17",
-  "last_known": "2026-12-18",
-  "last": 2.13,
-  "prev": 2.09,
+  "last_period": "2026-12-18",
+  "last_known": "2026-12-19",
+  "last": 2.14,
+  "prev": 2.13,
   "chg_3m": -0.2,
   "chg_12m": -0.1,
-  "n": 5494,
-  "stale": true
+  "n": 5495
  },
  "US_HY_SPREAD": {
   "name": "US high-yield credit spread",
@@ -410,8 +410,7 @@
   "prev": 4.081,
   "chg_3m": 0.019,
   "chg_12m": 0.744,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "US_CORE_CPI_YOY": {
   "name": "US core CPI inflation (y/y)",
@@ -427,7 +426,8 @@
   "prev": 2.87,
   "chg_3m": 0.163,
   "chg_12m": 0.033,
-  "n": 262
+  "n": 262,
+  "stale": true
  },
  "US_UNRATE": {
   "name": "US unemployment rate",
@@ -543,8 +543,7 @@
   "prev": 6.743,
   "chg_3m": 0.003,
   "chg_12m": 0.193,
-  "n": 1146,
-  "stale": true
+  "n": 1146
  },
  "ECB_RATE": {
   "name": "ECB deposit rate",
@@ -577,7 +576,8 @@
   "prev": 2.755,
   "chg_3m": -0.3,
   "chg_12m": 0.835,
-  "n": 263
+  "n": 263,
+  "stale": true
  },
  "DE_10Y": {
   "name": "Germany 10-year yield (monthly)",
