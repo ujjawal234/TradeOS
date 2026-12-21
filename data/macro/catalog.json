@@ -61,8 +61,7 @@
   "prev": 7.817,
   "chg_3m": 0.103,
   "chg_12m": -0.196,
-  "n": 86,
-  "stale": true
+  "n": 86
  },
  "IN_10Y": {
   "name": "India 10-year government bond yield (monthly avg)",
@@ -78,8 +77,7 @@
   "prev": 7.39,
   "chg_3m": 0.44,
   "chg_12m": 0.743,
-  "n": 180,
-  "stale": true
+  "n": 180
  },
  "IN_CPI_YOY_OECD": {
   "name": "India CPI y/y (OECD series)",
@@ -95,8 +93,7 @@
   "prev": 2.586,
   "chg_3m": -0.578,
   "chg_12m": -1.249,
-  "n": 243,
-  "stale": true
+  "n": 243
  },
  "IN_FX_RESERVES": {
   "name": "India FX reserves excl. gold (US$ bn)",
@@ -112,8 +109,7 @@
   "prev": 631.72,
   "chg_3m": 26.091,
   "chg_12m": 26.269,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "IN_EXPORTS_YOY": {
   "name": "India goods exports (y/y)",
@@ -129,8 +125,7 @@
   "prev": 23.057,
   "chg_3m": 27.541,
   "chg_12m": 59.746,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "IN_IMPORTS_YOY": {
   "name": "India goods imports (y/y)",
@@ -146,8 +141,7 @@
   "prev": 7.997,
   "chg_3m": 1.239,
   "chg_12m": 0.862,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "IN_CLI": {
   "name": "India composite leading indicator (OECD, 100 = trend)",
@@ -179,8 +173,7 @@
   "prev": 92.67,
   "chg_3m": -3.22,
   "chg_12m": 1.3,
-  "n": 5497,
-  "stale": true
+  "n": 5497
  },
  "IN_GDP_ANNUAL": {
   "name": "India real GDP growth (annual, World Bank)",
@@ -228,8 +221,7 @@
   "prev": 4.14,
   "chg_3m": 0.26,
   "chg_12m": 0.5,
-  "n": 8021,
-  "stale": true
+  "n": 8021
  },
  "US_2Y": {
   "name": "US 2-year Treasury yield",
@@ -271,14 +263,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-17",
-  "last_known": "2026-12-18",
-  "last": 0.18,
-  "prev": 0.19,
-  "chg_3m": -0.07,
-  "chg_12m": -0.55,
-  "n": 5494,
-  "stale": true
+  "last_period": "2026-12-18",
+  "last_known": "2026-12-19",
+  "last": 0.17,
+  "prev": 0.18,
+  "chg_3m": -0.03,
+  "chg_12m": -0.53,
+  "n": 5495
  },
  "US_REAL_10Y": {
   "name": "US 10-year real yield (TIPS)",
@@ -319,14 +310,14 @@
   "source": "FRED BAMLH0A0HYM2",
   "group": "global",
   "lag_days": 1,
-  "first": "2023-12-19",
-  "last_period": "2026-12-17",
-  "last_known": "2026-12-18",
-  "last": 3.71,
-  "prev": 3.89,
-  "chg_3m": 1.03,
-  "chg_12m": 0.83,
-  "n": 786
+  "first": "2023-12-22",
+  "last_period": "2026-12-18",
+  "last_known": "2026-12-19",
+  "last": 3.65,
+  "prev": 3.71,
+  "chg_3m": 0.99,
+  "chg_12m": 0.82,
+  "n": 784
  },
  "US_IG_SPREAD": {
   "name": "US investment-grade credit spread",
@@ -335,15 +326,14 @@
   "source": "FRED BAMLC0A0CM",
   "group": "global",
   "lag_days": 1,
-  "first": "2023-12-19",
-  "last_period": "2026-12-17",
-  "last_known": "2026-12-18",
-  "last": 0.99,
-  "prev": 1.03,
-  "chg_3m": 0.22,
-  "chg_12m": 0.19,
-  "n": 785,
-  "stale": true
+  "first": "2023-12-22",
+  "last_period": "2026-12-18",
+  "last_known": "2026-12-19",
+  "last": 0.97,
+  "prev": 0.99,
+  "chg_3m": 0.2,
+  "chg_12m": 0.18,
+  "n": 783
  },
  "USD_BROAD": {
   "name": "US dollar, broad trade-weighted index",
@@ -359,8 +349,7 @@
   "prev": 125.203,
   "chg_3m": 6.468,
   "chg_12m": 5.27,
-  "n": 5250,
-  "stale": true
+  "n": 5250
  },
  "BRENT_SPOT": {
   "name": "Brent crude spot (US$/bbl)",
@@ -376,8 +365,7 @@
   "prev": 84.28,
   "chg_3m": -36.33,
   "chg_12m": 21.98,
-  "n": 5495,
-  "stale": true
+  "n": 5495
  },
  "US_FIN_STRESS": {
   "name": "St. Louis Fed financial stress index (0 = normal)",
@@ -393,8 +381,7 @@
   "prev": -0.452,
   "chg_3m": 0.624,
   "chg_12m": 0.129,
-  "n": 1145,
-  "stale": true
+  "n": 1145
  },
  "US_CPI_YOY": {
   "name": "US CPI inflation (y/y)",
@@ -426,8 +413,7 @@
   "prev": 2.87,
   "chg_3m": 0.163,
   "chg_12m": 0.033,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "US_UNRATE": {
   "name": "US unemployment rate",
@@ -475,8 +461,7 @@
   "prev": 1.831,
   "chg_3m": 0.528,
   "chg_12m": 0.735,
-  "n": 263,
-  "stale": true
+  "n": 263
  },
  "US_RETAIL_YOY": {
   "name": "US retail sales (y/y)",
@@ -492,8 +477,7 @@
   "prev": 6.894,
   "chg_3m": 0.524,
   "chg_12m": 3.478,
-  "n": 263,
-  "stale": true
+  "n": 263
  },
  "US_SENTIMENT": {
   "name": "US consumer sentiment (Michigan)",
@@ -509,8 +493,7 @@
   "prev": 48.0,
   "chg_3m": -0.2,
   "chg_12m": 0.5,
-  "n": 263,
-  "stale": true
+  "n": 263
  },
  "US_M2_YOY": {
   "name": "US money supply M2 (y/y)",
@@ -526,8 +509,7 @@
   "prev": 5.712,
   "chg_3m": 0.533,
   "chg_12m": 1.614,
-  "n": 262,
-  "stale": true
+  "n": 262
  },
  "FED_BALANCE": {
   "name": "Fed balance sheet (US$ trn)",
@@ -553,14 +535,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-01",
-  "last_period": "2026-12-18",
-  "last_known": "2026-12-19",
+  "last_period": "2026-12-21",
+  "last_known": "2026-12-22",
   "last": 2.5,
   "prev": 2.5,
   "chg_3m": 0.0,
   "chg_12m": 0.5,
-  "n": 8022,
-  "stale": true
+  "n": 8025
  },
  "JP_10Y": {
   "name": "Japan 10-year yield (monthly)",
@@ -576,8 +557,7 @@
   "prev": 2.755,
   "chg_3m": -0.3,
   "chg_12m": 0.835,
-  "n": 263,
-  "stale": true
+  "n": 263
  },
  "DE_10Y": {
   "name": "Germany 10-year yield (monthly)",
@@ -609,8 +589,7 @@
   "prev": 14507.974,
   "chg_3m": -1222.707,
   "chg_12m": 2296.53,
-  "n": 263,
-  "stale": true
+  "n": 263
  },
  "US_INIT_CLAIMS": {
   "name": "US initial jobless claims (thousands)",
@@ -626,7 +605,6 @@
   "prev": 195.0,
   "chg_3m": -17.0,
   "chg_12m": -43.0,
-  "n": 1146,
-  "stale": true
+  "n": 1146
  }
 }
