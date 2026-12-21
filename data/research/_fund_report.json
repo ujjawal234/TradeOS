@@ -1,52 +1,11 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "companies": 496,
  "of": 501,
  "new_quarters": 0,
- "errors": 11,
- "error_examples": [
-  {
-   "sym": "CCL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "CLEANMAX",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "COALINDIA",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "CIEINDIA",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CLEAN",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "CMPDI",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "COHANCE",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "COCHINSHIP",
-   "new": 0,
-   "err": "list http 403"
-  }
- ],
+ "errors": 0,
+ "error_examples": [],
  "profiles": 504,
- "minutes": 1.4,
- "hot": 98
+ "minutes": 2.7,
+ "hot": 49
 }
