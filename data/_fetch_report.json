@@ -1,7 +1,7 @@
 {
- "at": "2026-12-23T17:31:58Z",
+ "at": "2026-12-24T17:26:40Z",
  "symbols": 70,
- "failed": 31,
+ "failed": 33,
  "errors": {
   "BANKNIFTY": "no data",
   "NIFTYMEDIA": "no data",
@@ -19,7 +19,9 @@
   "BANKEX": "no data",
   "BSEMIDCAP": "no data",
   "BSESMALLCAP": "no data",
+  "SPX": "no data",
   "NASDAQ": "no data",
+  "RUSSELL2000": "no data",
   "USVIX": "no data",
   "MSCI_EM": "no data",
   "USDINR": "no data",
