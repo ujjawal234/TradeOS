@@ -1,11 +1,52 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "companies": 496,
  "of": 501,
  "new_quarters": 0,
- "errors": 0,
- "error_examples": [],
+ "errors": 31,
+ "error_examples": [
+  {
+   "sym": "360ONE",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ACE",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "AMBER",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "AADHARHFC",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ALKEM",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ADANIENSOL",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ANGELONE",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ASIANPAINT",
+   "new": 0,
+   "err": "list http 403"
+  }
+ ],
  "profiles": 504,
- "minutes": 0.1,
- "hot": 45
+ "minutes": 7.2,
+ "hot": 73
 }
