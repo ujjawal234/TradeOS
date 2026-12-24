@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T18:59",
+ "asof": "2026-12-24T18:42",
  "ok": 37,
  "errors": {
   "IN_REPO": "https://stats.bis.org/api/v1/data/WS_CBPOL/D.IN?format=csv&startPeriod=2000-01-01: http 503"
