@@ -264,13 +264,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-23",
-  "last_known": "2026-12-24",
-  "last": 0.17,
+  "last_period": "2026-12-24",
+  "last_known": "2026-12-25",
+  "last": 0.19,
   "prev": 0.17,
-  "chg_3m": -0.19,
-  "chg_12m": -0.51,
-  "n": 5498
+  "chg_3m": -0.17,
+  "chg_12m": -0.48,
+  "n": 5499
  },
  "US_REAL_10Y": {
   "name": "US 10-year real yield (TIPS)",
@@ -296,13 +296,13 @@
   "group": "global",
   "lag_days": 1,
   "first": "2005-01-03",
-  "last_period": "2026-12-23",
-  "last_known": "2026-12-24",
+  "last_period": "2026-12-24",
+  "last_known": "2026-12-25",
   "last": 2.17,
-  "prev": 2.16,
+  "prev": 2.17,
   "chg_3m": -0.17,
-  "chg_12m": -0.06,
-  "n": 5498
+  "chg_12m": -0.05,
+  "n": 5499
  },
  "US_HY_SPREAD": {
   "name": "US high-yield credit spread",
