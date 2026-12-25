@@ -1,22 +1,17 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "companies": 496,
  "of": 501,
  "new_quarters": 0,
- "errors": 31,
+ "errors": 336,
  "error_examples": [
   {
-   "sym": "360ONE",
+   "sym": "ABBOTINDIA",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "ACE",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AMBER",
+   "sym": "ABB",
    "new": 0,
    "err": "list http 403"
   },
@@ -26,27 +21,32 @@
    "err": "list http 403"
   },
   {
-   "sym": "ALKEM",
+   "sym": "AAVAS",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "ADANIENSOL",
+   "sym": "360ONE",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "ANGELONE",
+   "sym": "AARTIIND",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "ASIANPAINT",
+   "sym": "ABREL",
+   "new": 0,
+   "err": "list http 403"
+  },
+  {
+   "sym": "ABCAPITAL",
    "new": 0,
    "err": "list http 403"
   }
  ],
  "profiles": 504,
- "minutes": 7.2,
- "hot": 73
+ "minutes": 17.5,
+ "hot": 71
 }
