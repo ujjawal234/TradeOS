@@ -1,52 +1,52 @@
 {
- "asof": "2026-12-25",
+ "asof": "2026-12-28",
  "companies": 496,
  "of": 501,
  "new_quarters": 0,
- "errors": 336,
+ "errors": 181,
  "error_examples": [
   {
-   "sym": "ABBOTINDIA",
+   "sym": "CEMPRO",
+   "new": 0,
+   "err": "integrated list http 403"
+  },
+  {
+   "sym": "CENTRALBK",
+   "new": 0,
+   "err": "integrated list http 403"
+  },
+  {
+   "sym": "CGPOWER",
+   "new": 0,
+   "err": "integrated list http 403"
+  },
+  {
+   "sym": "CDSL",
+   "new": 0,
+   "err": "integrated list http 403"
+  },
+  {
+   "sym": "CHAMBLFERT",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "ABB",
+   "sym": "CHOICEIN",
+   "new": 0,
+   "err": "integrated list http 403"
+  },
+  {
+   "sym": "CLEANMAX",
    "new": 0,
    "err": "list http 403"
   },
   {
-   "sym": "AADHARHFC",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AAVAS",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "360ONE",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "AARTIIND",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ABREL",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "ABCAPITAL",
+   "sym": "CMPDI",
    "new": 0,
    "err": "list http 403"
   }
  ],
  "profiles": 504,
- "minutes": 17.5,
- "hot": 71
+ "minutes": 10.5,
+ "hot": 39
 }
