@@ -1,52 +1,11 @@
 {
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "companies": 496,
  "of": 501,
- "new_quarters": 0,
- "errors": 181,
- "error_examples": [
-  {
-   "sym": "CEMPRO",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CENTRALBK",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CGPOWER",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CDSL",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CHAMBLFERT",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "CHOICEIN",
-   "new": 0,
-   "err": "integrated list http 403"
-  },
-  {
-   "sym": "CLEANMAX",
-   "new": 0,
-   "err": "list http 403"
-  },
-  {
-   "sym": "CMPDI",
-   "new": 0,
-   "err": "list http 403"
-  }
- ],
+ "new_quarters": 1,
+ "errors": 0,
+ "error_examples": [],
  "profiles": 504,
- "minutes": 10.5,
- "hot": 39
+ "minutes": 0.9,
+ "hot": 16
 }
