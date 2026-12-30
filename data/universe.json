@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "lists_fetched": {
   "nifty50": true,
   "nifty200": true,
@@ -256,7 +256,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1200,
+   "lot_size": 1350,
    "nifty50": false
   },
   "ANANDRATHI": {
@@ -326,7 +326,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 125
+   "lot_size": 75
   },
   "APOLLOTYRE": {
    "name": "Apollo Tyres Ltd.",
@@ -664,7 +664,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 2625,
+   "lot_size": 1250,
    "nifty50": false
   },
   "BIOCON": {
@@ -698,7 +698,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 325,
+   "lot_size": 350,
    "nifty50": false
   },
   "BOSCHLTD": {
@@ -707,7 +707,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 500,
+   "lot_size": 300,
    "nifty50": false
   },
   "BPCL": {
@@ -915,7 +915,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 625,
+   "lot_size": 300,
    "nifty50": false
   },
   "CHOLAHLDNG": {
@@ -1074,7 +1074,7 @@
    "industry": "Consumer Durables",
    "nifty500": true,
    "fno": true,
-   "lot_size": 2150,
+   "lot_size": 2325,
    "nifty50": false,
    "nifty200": false
   },
@@ -1100,9 +1100,10 @@
    "name": "Cupid Ltd.",
    "industry": "Fast Moving Consumer Goods",
    "nifty500": true,
+   "fno": true,
+   "lot_size": 1200,
    "nifty50": false,
-   "nifty200": false,
-   "fno": false
+   "nifty200": false
   },
   "CYIENT": {
    "name": "Cyient Ltd.",
@@ -1118,7 +1119,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1250,
+   "lot_size": 1375,
    "nifty50": false
   },
   "DALBHARAT": {
@@ -1409,7 +1410,7 @@
    "industry": "Automobile and Auto Components",
    "nifty500": true,
    "fno": true,
-   "lot_size": 25,
+   "lot_size": 30,
    "nifty50": false,
    "nifty200": false
   },
@@ -1544,7 +1545,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 500,
+   "lot_size": 600,
    "nifty50": false
   },
   "GODREJIND": {
@@ -1610,8 +1611,9 @@
    "industry": "Financial Services",
    "nifty500": true,
    "nifty200": true,
-   "nifty50": false,
-   "fno": false
+   "fno": true,
+   "lot_size": 2200,
+   "nifty50": false
   },
   "GRSE": {
    "name": "Garden Reach Shipbuilders & Engineers Ltd.",
@@ -1652,9 +1654,10 @@
    "name": "HBL Engineering Ltd.",
    "industry": "Capital Goods",
    "nifty500": true,
+   "fno": true,
+   "lot_size": 700,
    "nifty50": false,
-   "nifty200": false,
-   "fno": false
+   "nifty200": false
   },
   "HCLTECH": {
    "name": "HCL Technologies Ltd.",
@@ -1689,7 +1692,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 650
+   "lot_size": 750
   },
   "HDFCLIFE": {
    "name": "HDFC Life Insurance Company Ltd.",
@@ -1849,7 +1852,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 325,
+   "lot_size": 350,
    "nifty50": false
   },
   "ICICILIFE": {
@@ -1857,7 +1860,7 @@
    "industry": "Financial Services",
    "nifty500": true,
    "fno": true,
-   "lot_size": 925,
+   "lot_size": 1100,
    "nifty50": false,
    "nifty200": false
   },
@@ -1875,7 +1878,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 71475,
+   "lot_size": 36125,
    "nifty50": false
   },
   "IDFCFIRSTB": {
@@ -2004,7 +2007,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 400
+   "lot_size": 500
   },
   "INOXINDIA": {
    "name": "INOX India Ltd.",
@@ -2095,7 +2098,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 5425,
+   "lot_size": 6450,
    "nifty50": false
   },
   "ITC": {
@@ -2105,7 +2108,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 1725
+   "lot_size": 1975
   },
   "ITCHOTELS": {
    "name": "ITC Hotels Ltd.",
@@ -2387,7 +2390,7 @@
    "industry": "Information Technology",
    "nifty500": true,
    "fno": true,
-   "lot_size": 775,
+   "lot_size": 975,
    "nifty200": true,
    "nifty50": false
   },
@@ -2437,8 +2440,9 @@
    "industry": "Consumer Services",
    "nifty500": true,
    "nifty200": true,
-   "nifty50": false,
-   "fno": false
+   "fno": true,
+   "lot_size": 725,
+   "nifty50": false
   },
   "LGEINDIA": {
    "name": "LG Electronics India Ltd.",
@@ -2478,9 +2482,10 @@
    "name": "Lloyds Metals And Energy Ltd.",
    "industry": "Metals & Mining",
    "nifty500": true,
+   "fno": true,
+   "lot_size": 350,
    "nifty50": false,
-   "nifty200": false,
-   "fno": false
+   "nifty200": false
   },
   "LODHA": {
    "name": "Lodha Developers Ltd.",
@@ -2900,7 +2905,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 1500
+   "lot_size": 1600
   },
   "NTPCGREEN": {
    "name": "NTPC Green Energy Ltd.",
@@ -2932,7 +2937,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 3125,
+   "lot_size": 1575,
    "nifty50": false
   },
   "OBEROIRLTY": {
@@ -3018,7 +3023,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1075,
+   "lot_size": 1450,
    "nifty50": false
   },
   "PAYTM": {
@@ -3027,7 +3032,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 725,
+   "lot_size": 325,
    "nifty50": false
   },
   "PCBL": {
@@ -3062,7 +3067,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1300,
+   "lot_size": 1525,
    "nifty50": false
   },
   "PFOCUS": {
@@ -3106,7 +3111,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 175,
+   "lot_size": 225,
    "nifty50": false
   },
   "PINELABS": {
@@ -3158,7 +3163,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 125,
+   "lot_size": 75,
    "nifty50": false
   },
   "POLYMED": {
@@ -3291,7 +3296,7 @@
    "industry": "Financial Services",
    "nifty500": true,
    "fno": true,
-   "lot_size": 3175,
+   "lot_size": 1275,
    "nifty50": false,
    "nifty200": false
   },
@@ -3301,7 +3306,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1575,
+   "lot_size": 1675,
    "nifty50": false
   },
   "REDINGTON": {
@@ -3375,7 +3380,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1925,
+   "lot_size": 2525,
    "nifty50": false
   },
   "SAGILITY": {
@@ -3654,7 +3659,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1825,
+   "lot_size": 1925,
    "nifty50": false
   },
   "SYNGENE": {
@@ -3720,7 +3725,7 @@
    "industry": "Information Technology",
    "nifty500": true,
    "fno": true,
-   "lot_size": 125,
+   "lot_size": 175,
    "nifty200": true,
    "nifty50": false
   },
@@ -3773,15 +3778,16 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 225
+   "lot_size": 250
   },
   "TDPOWERSYS": {
    "name": "TD Power Systems Ltd.",
    "industry": "Capital Goods",
    "nifty500": true,
+   "fno": true,
+   "lot_size": 800,
    "nifty50": false,
-   "nifty200": false,
-   "fno": false
+   "nifty200": false
   },
   "TECHM": {
    "name": "Tech Mahindra Ltd.",
@@ -3889,7 +3895,7 @@
    "nifty200": true,
    "nifty50": true,
    "fno": true,
-   "lot_size": 1600
+   "lot_size": 1750
   },
   "TORNTPHARM": {
    "name": "Torrent Pharmaceuticals Ltd.",
@@ -4066,7 +4072,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 1150,
+   "lot_size": 1975,
    "nifty50": false
   },
   "VEDPOWER": {
@@ -4116,7 +4122,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 375,
+   "lot_size": 475,
    "nifty50": false
   },
   "VTL": {
@@ -4133,7 +4139,7 @@
    "nifty500": true,
    "nifty200": true,
    "fno": true,
-   "lot_size": 175,
+   "lot_size": 225,
    "nifty50": false
   },
   "WELCORP": {
@@ -4173,9 +4179,10 @@
    "name": "Wockhardt Ltd.",
    "industry": "Healthcare",
    "nifty500": true,
+   "fno": true,
+   "lot_size": 225,
    "nifty50": false,
-   "nifty200": false,
-   "fno": false
+   "nifty200": false
   },
   "YESBANK": {
    "name": "Yes Bank Ltd.",
