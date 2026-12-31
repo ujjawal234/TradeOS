@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "days": 131,
  "days_used": 131,
  "download": {
@@ -21,68 +21,68 @@
   "SENSEX",
   "SENSEX50"
  ],
- "bundle_bytes": 4667444,
+ "bundle_bytes": 4667299,
  "bundles": 2,
  "largest": [
   [
    "NIFTY.c",
-   54776
+   54951
   ],
   [
    "NIFTYNXT50.c",
-   53627
+   53714
   ],
   [
    "BANKNIFTY.c",
-   52292
+   52328
   ],
   [
    "MIDCPNIFTY.c",
-   47805
+   47812
   ],
   [
    "SENSEX.c",
-   46294
+   46153
   ],
   [
    "FINNIFTY.c",
-   41837
+   41859
   ],
   [
    "BOSCHLTD.c",
-   25506
+   25355
   ],
   [
    "SOLARINDS.c",
-   25318
+   25167
   ],
   [
    "SHREECEM.c",
-   24552
+   24592
   ],
   [
    "PAGEIND.c",
-   24093
+   24108
   ],
   [
    "MARUTI.c",
-   23957
+   23935
   ],
   [
    "BAJAJ-AUTO.c",
-   23682
+   23706
   ],
   [
    "ULTRACEMCO.c",
-   23544
+   23536
   ],
   [
    "POLYCAB.c",
-   22993
+   23158
   ],
   [
    "APOLLOHOSP.c",
-   22914
+   22843
   ]
  ],
  "debug": {},
