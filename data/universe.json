@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "lists_fetched": {
   "nifty50": true,
   "nifty200": true,
@@ -1172,6 +1172,14 @@
    "nifty200": false,
    "fno": false
   },
+  "DHOOTTRANS": {
+   "name": "Dhoot Transmission Ltd.",
+   "industry": "Automobile and Auto Components",
+   "nifty500": true,
+   "nifty50": false,
+   "nifty200": false,
+   "fno": false
+  },
   "DIVISLAB": {
    "name": "Divi's Laboratories Ltd.",
    "industry": "Healthcare",
@@ -1702,14 +1710,6 @@
    "nifty50": true,
    "fno": true,
    "lot_size": 1100
-  },
-  "HEGAM": {
-   "name": "HEG Advanced Materials Ltd.",
-   "industry": "Capital Goods",
-   "nifty500": true,
-   "nifty50": false,
-   "nifty200": false,
-   "fno": false
   },
   "HEROMOTOCO": {
    "name": "Hero MotoCorp Ltd.",

@@ -1,7 +1,7 @@
 {
- "at": "2026-12-30T17:54:49Z",
+ "at": "2026-12-31T18:02:11Z",
  "symbols": 70,
- "failed": 27,
+ "failed": 28,
  "errors": {
   "BANKNIFTY": "no data",
   "NIFTYMEDIA": "no data",
@@ -25,6 +25,7 @@
   "GBPINR": "no data",
   "JPYINR": "no data",
   "SILVER": "no data",
+  "CRUDE": "no data",
   "BRENT": "no data",
   "NATGAS": "no data",
   "COPPER": "no data",
