@@ -1,8 +1,8 @@
-Window 2026-06-24 to 2026-12-31; removed 2 old cache files
-F&O bhavcopy: 1 trading days to fetch of 131
+Window 2026-06-25 to 2027-01-01; removed 2 old cache files
+F&O bhavcopy: 1 trading days to fetch of 130
   0/1 scanned, 1 files, 1s
 Downloaded 1 new F&O files; not available: {}
 BSE F&O: 1 new files of 1; not available: {}
 Symbol changes: 1085
-  built 0/131 days (2026-06-24), 218 underlyings, 0s
-Options: 240 underlyings, 4.7 MB gzip in 2 bundles
+  built 0/130 days (2026-06-29), 218 underlyings, 0s
+Options: 240 underlyings, 4.6 MB gzip in 2 bundles
