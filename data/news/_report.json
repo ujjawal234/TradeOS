@@ -12,9 +12,9 @@
  "Entrackr": "error HTTPError",
  "CNBC Economy": 30,
  "CNBC World": 30,
- "filings_fetched": 1329,
- "headlines": 7900,
+ "filings_fetched": 1030,
+ "headlines": 7649,
  "filings": 31606,
- "events": 107,
- "asof": "2027-01-01 23:17"
+ "events": 104,
+ "asof": "2027-01-02 02:53"
 }
