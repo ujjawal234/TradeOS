@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T18:02:11Z",
+ "at": "2027-01-01T18:24:32Z",
  "symbols": 70,
- "failed": 28,
+ "failed": 22,
  "errors": {
   "BANKNIFTY": "no data",
   "NIFTYMEDIA": "no data",
@@ -19,16 +19,10 @@
   "BANKEX": "no data",
   "BSEMIDCAP": "no data",
   "BSESMALLCAP": "no data",
-  "USVIX": "no data",
   "USDINR": "no data",
   "EURINR": "no data",
   "GBPINR": "no data",
   "JPYINR": "no data",
-  "SILVER": "no data",
-  "CRUDE": "no data",
-  "BRENT": "no data",
-  "NATGAS": "no data",
-  "COPPER": "no data",
   "BITCOIN": "no data",
   "ETHEREUM": "no data"
  }
